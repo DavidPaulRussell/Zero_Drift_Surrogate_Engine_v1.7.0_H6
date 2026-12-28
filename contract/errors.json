@@ -1,0 +1,20 @@
+{
+  "schema": "umf8s-b01.errors.v1",
+  "errors": {
+    "E_INPUT_SHAPE": {"scope": "Phase 0", "meaning": "dataset array shape or length violates boundary contract", "behaviour": "raise before any fitting; no partial state written"},
+    "E_INPUT_BOUNDS": {"scope": "Phase 0", "meaning": "T, D, or output dimension outside U-FORMAT bounds", "behaviour": "reject with diagnostic"},
+    "E_INPUT_NONFINITE": {"scope": "Phase 0", "meaning": "NaN or Inf in input arrays", "behaviour": "reject; do not substitute values"},
+    "E_CLOSURE": {"scope": "Phase 1/2", "meaning": "T14 closure obstruction (delta Delta_8S == 0): candidate cannot be admitted to Tier A", "behaviour": "route to Tier B or Oracle Seam; zero Tier A write; emit typed error in classifier result"},
+    "E_SPECTRAL": {"scope": "Phase 2", "meaning": "fitted autonomous spectral radius exceeds 1 + eta", "behaviour": "reject law; tighten STLSQ / ridge or expand basis"},
+    "E_BUDGET": {"scope": "Phase 2", "meaning": "PNRG1 byte budget (4096 B) exceeded", "behaviour": "reject compilation"},
+    "E_TYPING": {"scope": "Phase 2", "meaning": "compiler51 static typing failure or dynamic fallback requested", "behaviour": "reject law; no dynamic fallback exists in PNRG1 v1"},
+    "E_UFMT": {"scope": "Phase 2", "meaning": "U-FORMAT limit violated (including explicit zero coefficient)", "behaviour": "reject law"},
+    "E_Q31": {"scope": "Phase 2", "meaning": "dyadic coefficient outside Q31 |p|/2^b bound", "behaviour": "reject quantization"},
+    "E_PROJECTION_BOUND": {"scope": "Phase 3", "meaning": "measured exact-vs-projected divergence reaches or exceeds delta/(1-L_K)", "behaviour": "do not claim QG3; reduce b0 error or K"},
+    "E_BITWIDTH": {"scope": "Phase 3", "meaning": "peak rational bit-width reaches 4096-bit cap", "behaviour": "halve K below K_safe and re-verify Prop 5.1 ceiling"},
+    "E_ANOMALY_MELT": {"scope": "Phase 3", "meaning": "live observation diverged from invariant manifold beyond Delta_max", "behaviour": "halt Tier A state mutation; emit ANOMALY_MELT; freeze law; trigger Plane 2 re-chart"},
+    "E_JOURNAL_CORRUPT": {"scope": "Phase 3/5", "meaning": "QJournal hash chain / JSON integrity failure", "behaviour": "refuse append; recover torn tail or roll back to verified backup"},
+    "E_KKT_FAILED": {"scope": "Phase 1", "meaning": "T11 optimisation candidate fails KKT/Euler-Lagrange pre-check", "behaviour": "deny T11 classification; do not compile as optimisation fold"},
+    "E_PRECONDITION": {"scope": "all", "meaning": "required file, manifest hash or environment precondition missing", "behaviour": "block dependent stage and record status"}
+  }
+}

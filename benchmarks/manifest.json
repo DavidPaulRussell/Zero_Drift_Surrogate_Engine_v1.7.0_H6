@@ -1,0 +1,195 @@
+{
+  "schema": "b01.benchmarks.manifest.v1",
+  "seed": 20261115,
+  "dataset_spec": {
+    "T": 1000,
+    "obs_dim": 16,
+    "latent_dim": 3,
+    "input_dim": 1,
+    "output_dim": 3,
+    "noise_sigma": 0.0015,
+    "split": {
+      "crystallization": 600,
+      "validation_shadowing": 250,
+      "regime_shift_stress": 150
+    },
+    "regime_shift_global_tick": 880
+  },
+  "normalization": {
+    "mean_z": [
+      -3.622750365740576,
+      -2.1818008583677018,
+      -5.351073849760397,
+      -2.4083918911313043,
+      -6.661353281986527,
+      1.5951234122012474,
+      -2.963429579167071,
+      7.270543525109622,
+      -3.9104121274225374,
+      1.6128942143996468,
+      0.9759978800967224,
+      -0.9443565102302709,
+      6.626556853413711,
+      -1.3624910219102286,
+      1.2214311267311717,
+      -1.7490943630463343
+    ],
+    "scale_z": [
+      0.32935327882652427,
+      0.562375073043698,
+      0.587009503407309,
+      0.7377121354530906,
+      0.8308227655063551,
+      0.6374792772493052,
+      0.7227030924541857,
+      0.8939825042536206,
+      0.7508688989236191,
+      0.33258021405962107,
+      0.1272039086551631,
+      0.375158560474213,
+      1.1504862721529343,
+      0.06191358640150832,
+      0.5498240529603012,
+      0.6607186588145019
+    ],
+    "u_scale": 1.0,
+    "y_mean": [
+      -3.622750365740576,
+      -2.1818008583677018,
+      -5.351073849760397
+    ],
+    "y_scale": [
+      0.32935327882652427,
+      0.562375073043698,
+      0.587009503407309
+    ]
+  },
+  "datasets": {
+    "positive": {
+      "files": [
+        "positive_z.npy",
+        "positive_y.npy",
+        "positive_u.npy"
+      ],
+      "shape": [
+        1001,
+        16
+      ],
+      "content_sha256": "ef930fdd206436886e9321a332768142f5189771335187941d8cae89c27ef44c",
+      "split": {
+        "crystallization": 600,
+        "validation_shadowing": 250,
+        "regime_shift_stress": 150
+      },
+      "regime_shift_global_tick": 880
+    },
+    "control_gaussian_iid": {
+      "files": [
+        "control_gaussian_iid.npy"
+      ],
+      "shape": [
+        1001,
+        16
+      ],
+      "content_sha256": "9b7563ff0afbf12e5ce756c48a04dcb9d72c1cdaf37a15d9f82d8aee40d756d3"
+    },
+    "control_shuffled_time": {
+      "files": [
+        "control_shuffled_time.npy"
+      ],
+      "shape": [
+        1001,
+        16
+      ],
+      "content_sha256": "234b55ee0fa359ec5620554a20adaac03d7c66928711e8af4db0fbb714fb5d9d"
+    },
+    "control_nonautonomous_rank1_drift": {
+      "files": [
+        "control_nonautonomous_rank1_drift.npy"
+      ],
+      "shape": [
+        1001,
+        16
+      ],
+      "content_sha256": "ab0fbd71c41d3dbce740fe99ddbab46f8dd1b944f6e0235ac96936707dd60925"
+    },
+    "control_quadratic_closure_obstruction": {
+      "files": [
+        "control_quadratic_closure_obstruction.npy"
+      ],
+      "shape": [
+        1001,
+        16
+      ],
+      "content_sha256": "efd02ba1aa304e7c317ee53aebdef6990403b07cb3362f850f4d71bfaf4db003"
+    }
+  },
+  "controls_expected": [
+    "control_gaussian_iid",
+    "control_shuffled_time",
+    "control_nonautonomous_rank1_drift",
+    "control_quadratic_closure_obstruction"
+  ],
+  "ground_truth": {
+    "A0": [
+      [
+        0.6875,
+        0.09375,
+        0.046875
+      ],
+      [
+        0.09375,
+        0.6875,
+        0.09375
+      ],
+      [
+        0.046875,
+        0.09375,
+        0.625
+      ]
+    ],
+    "A1": [
+      [
+        0.078125,
+        -0.03125,
+        0.015625
+      ],
+      [
+        0.015625,
+        0.0625,
+        -0.046875
+      ],
+      [
+        -0.03125,
+        0.015625,
+        0.0625
+      ]
+    ],
+    "B0": [
+      2.0,
+      -1.25,
+      1.625
+    ],
+    "B1": [
+      0.125,
+      0.09375,
+      -0.0625
+    ],
+    "note": "synthetic benchmark fixtures authored for this build; exact dyadic rationals"
+  },
+  "split_slices": {
+    "crystallization": [
+      0,
+      600
+    ],
+    "validation_shadowing": [
+      600,
+      850
+    ],
+    "regime_shift_stress": [
+      850,
+      1000
+    ],
+    "shift_tick_global": 880
+  }
+}

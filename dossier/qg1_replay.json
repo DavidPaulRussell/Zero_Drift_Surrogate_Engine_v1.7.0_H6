@@ -1,0 +1,43 @@
+{
+  "schema": "b01.qg1.replay.v1",
+  "platform_executed": "win32",
+  "runs": [
+    {
+      "run": 1,
+      "exit_code": 0,
+      "digest_sha256": "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+      "log": "verification/replay/run1.log",
+      "outdir": "verification/replay/run1",
+      "command": "C:\\Users\\russe\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\src\\run_b01.py --out C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\verification\\replay\\run1 --skip-bench"
+    },
+    {
+      "run": 2,
+      "exit_code": 0,
+      "digest_sha256": "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+      "log": "verification/replay/run2.log",
+      "outdir": "verification/replay/run2",
+      "command": "C:\\Users\\russe\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\src\\run_b01.py --out C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\verification\\replay\\run2 --skip-bench"
+    },
+    {
+      "run": 3,
+      "exit_code": 0,
+      "digest_sha256": "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+      "log": "verification/replay/run3.log",
+      "outdir": "verification/replay/run3",
+      "command": "C:\\Users\\russe\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\src\\run_b01.py --out C:\\Users\\russe\\.deepai-code\\scratch\\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\\execution\\B01_Zero_Drift_Surrogate_Engine\\verification\\replay\\run3 --skip-bench"
+    }
+  ],
+  "run_digests": [
+    "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+    "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+    "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7"
+  ],
+  "all_runs_succeeded": true,
+  "all_equal": true,
+  "bit_exact_windows_3x": true,
+  "windows_target": "PASS",
+  "linux_target": "NOT_EXECUTED",
+  "qg1_gate_bit": false,
+  "qg1_status": "PARTIAL",
+  "note": "QG1 requires 3x bit-exact replay AND Windows/Linux targets. Three cold Windows x64 runs are bit-exact; no Linux x86-64 environment was available, so the QG1 gate bit is intentionally 0."
+}

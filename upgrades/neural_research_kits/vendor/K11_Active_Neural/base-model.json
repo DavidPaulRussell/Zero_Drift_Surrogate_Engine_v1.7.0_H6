@@ -1,0 +1,463 @@
+{
+  "names": [
+    "Atlas.key",
+    "Beacon.key",
+    "Cedar.key",
+    "Delta.key",
+    "Atlas.coin",
+    "Beacon.coin",
+    "Cedar.coin",
+    "Delta.coin",
+    "Atlas.map",
+    "Beacon.map",
+    "Cedar.map",
+    "Delta.map"
+  ],
+  "nodes": [
+    [
+      "input",
+      "Atlas.key"
+    ],
+    [
+      "input",
+      "Beacon.key"
+    ],
+    [
+      "input",
+      "Cedar.key"
+    ],
+    [
+      "input",
+      "Delta.key"
+    ],
+    [
+      "input",
+      "Atlas.coin"
+    ],
+    [
+      "input",
+      "Beacon.coin"
+    ],
+    [
+      "input",
+      "Cedar.coin"
+    ],
+    [
+      "input",
+      "Delta.coin"
+    ],
+    [
+      "input",
+      "Atlas.map"
+    ],
+    [
+      "input",
+      "Beacon.map"
+    ],
+    [
+      "input",
+      "Cedar.map"
+    ],
+    [
+      "input",
+      "Delta.map"
+    ],
+    [
+      "linear",
+      0,
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        9,
+        1
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    [
+      "square",
+      13
+    ],
+    [
+      "linear",
+      0,
+      [
+        9,
+        1
+      ],
+      [
+        12,
+        -1
+      ]
+    ],
+    [
+      "square",
+      15
+    ],
+    [
+      "linear",
+      0,
+      [
+        14,
+        0.25
+      ],
+      [
+        16,
+        -0.25
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        0,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        0,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    [
+      "square",
+      19
+    ],
+    [
+      "linear",
+      0,
+      [
+        0,
+        1
+      ],
+      [
+        11,
+        -1
+      ]
+    ],
+    [
+      "square",
+      21
+    ],
+    [
+      "linear",
+      0,
+      [
+        20,
+        0.25
+      ],
+      [
+        22,
+        -0.25
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        0,
+        1
+      ],
+      [
+        23,
+        -1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        24,
+        1
+      ],
+      [
+        25,
+        1
+      ]
+    ],
+    [
+      "square",
+      26
+    ],
+    [
+      "linear",
+      0,
+      [
+        24,
+        1
+      ],
+      [
+        25,
+        -1
+      ]
+    ],
+    [
+      "square",
+      28
+    ],
+    [
+      "linear",
+      0,
+      [
+        27,
+        0.25
+      ],
+      [
+        29,
+        -0.25
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        6,
+        1
+      ],
+      [
+        30,
+        1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        -1
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        24,
+        1
+      ],
+      [
+        32,
+        1
+      ]
+    ],
+    [
+      "square",
+      33
+    ],
+    [
+      "linear",
+      0,
+      [
+        24,
+        1
+      ],
+      [
+        32,
+        -1
+      ]
+    ],
+    [
+      "square",
+      35
+    ],
+    [
+      "linear",
+      0,
+      [
+        34,
+        0.25
+      ],
+      [
+        36,
+        -0.25
+      ]
+    ],
+    [
+      "linear",
+      0,
+      [
+        10,
+        1
+      ],
+      [
+        37,
+        1
+      ]
+    ]
+  ],
+  "out": [
+    18,
+    1,
+    2,
+    3,
+    4,
+    5,
+    31,
+    7,
+    8,
+    9,
+    38,
+    11
+  ],
+  "gates": {
+    "Atlas.key": 9,
+    "Cedar.coin": 24,
+    "Cedar.map": 24
+  },
+  "rules": [
+    {
+      "kind": "copy",
+      "target": "Atlas.key",
+      "source": "Beacon.key",
+      "controls": [
+        "Beacon.map"
+      ],
+      "table": [
+        0,
+        1
+      ],
+      "terms": [
+        {
+          "c": 1,
+          "vars": [
+            "Beacon.map"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "keep",
+      "target": "Beacon.key"
+    },
+    {
+      "kind": "keep",
+      "target": "Cedar.key"
+    },
+    {
+      "kind": "keep",
+      "target": "Delta.key"
+    },
+    {
+      "kind": "keep",
+      "target": "Atlas.coin"
+    },
+    {
+      "kind": "keep",
+      "target": "Beacon.coin"
+    },
+    {
+      "kind": "copy",
+      "target": "Cedar.coin",
+      "source": "Beacon.coin",
+      "controls": [
+        "Atlas.key",
+        "Delta.map"
+      ],
+      "table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "c": 1,
+          "vars": [
+            "Atlas.key"
+          ]
+        },
+        {
+          "c": -1,
+          "vars": [
+            "Atlas.key",
+            "Delta.map"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "keep",
+      "target": "Delta.coin"
+    },
+    {
+      "kind": "keep",
+      "target": "Atlas.map"
+    },
+    {
+      "kind": "keep",
+      "target": "Beacon.map"
+    },
+    {
+      "kind": "copy",
+      "target": "Cedar.map",
+      "source": "Beacon.map",
+      "controls": [
+        "Atlas.key",
+        "Delta.map"
+      ],
+      "table": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "terms": [
+        {
+          "c": 1,
+          "vars": [
+            "Atlas.key"
+          ]
+        },
+        {
+          "c": -1,
+          "vars": [
+            "Atlas.key",
+            "Delta.map"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "keep",
+      "target": "Delta.map"
+    }
+  ]
+}

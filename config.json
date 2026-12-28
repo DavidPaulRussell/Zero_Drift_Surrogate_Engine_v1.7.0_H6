@@ -1,0 +1,65 @@
+{
+  "build_id": "UMF8S-B01",
+  "edition": "v2.0-dual-source",
+  "execution_id": "B01-refimpl-python-1.0.0",
+  "status": "in_progress",
+  "governance": "PRODUCTION HOLD",
+  "route": "reference_implementation_and_benchmark_on_synthetic_fixtures",
+  "python": "3.15.2",
+  "platform_note": "Windows x64 only; Linux x86-64 target and C11 compile are NOT executable in this environment",
+  "seed": 20261115,
+  "dataset": {
+    "T": 1000,
+    "obs_dim": 16,
+    "latent_dim": 3,
+    "input_dim": 1,
+    "output_dim": 3,
+    "noise_sigma": 0.0015,
+    "split": {"crystallization": 600, "validation_shadowing": 250, "regime_shift_stress": 150},
+    "regime_shift_global_tick": 880
+  },
+  "classifier": {
+    "eps_star": 1e-4,
+    "n_max": 128,
+    "energy_threshold": 0.995,
+    "min_one_step_r2": 0.98,
+    "max_holdout_rel_residual": 0.02,
+    "eta_stability": 0.01,
+    "spectral_radius_max": 1.01
+  },
+  "crystallizer": {
+    "ridge_lambda": 1e-10,
+    "stlsq_gamma": 0.002,
+    "stlsq_max_iter": 8,
+    "quantize_rel_tol": 2e-5,
+    "quantize_max_b": 24,
+    "max_pnrg1_bytes": 4096,
+    "u_format_limits": {
+      "states_min": 1, "states_max": 128,
+      "inputs_min": 1, "inputs_max": 128,
+      "outputs_min": 1, "outputs_max": 128,
+      "ticks_max": 8192,
+      "terms_per_row_max": 4096,
+      "terms_total_max": 32768
+    },
+    "pnrg1_limits": {
+      "program_bytes_max": 4096, "stack": 16, "local_roles": 16,
+      "scratch": 32, "arity_min": 1, "arity_max": 8, "repetition_stages_max": 32
+    }
+  },
+  "mf31rp": {
+    "b0": 20,
+    "b_input": 20,
+    "K_candidates": [10, 25, 50, 100],
+    "K_safe_bit_ceiling": 2048,
+    "hard_bit_cap": 4096,
+    "anomaly_delta_max": 0.06,
+    "projection_default": "Pi_2b0"
+  },
+  "gates": {
+    "qg1_replays": 3,
+    "qg1_cross_os": "OPEN (Linux target unavailable)",
+    "ovpp_weights": {"residual": 0.85, "closure_leak": 0.10, "term_ratio": 0.01}
+  },
+  "stress": {"n_states": 128, "ticks": 100000, "K": 50, "target_L_K": 0.95}
+}

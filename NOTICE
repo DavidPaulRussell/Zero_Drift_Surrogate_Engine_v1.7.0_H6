@@ -1,0 +1,23 @@
+NOTICE
+======
+
+Product: B01_Zero_Drift_Surrogate_Engine (UMF8S-B01 Zero-Drift Surrogate Engine)
+Release: v1.7.0-neural-kits-hardened (Package 1.7.0 / Hardening Revision H6)
+Copyright (C) 2026 RUSSELL PHILIP SMITHSON
+
+License Notice:
+This project is licensed under the GNU General Public License, Version 3.0
+(GPL-3.0-or-later). See the accompanying `LICENSE` and `COPYRIGHT` files for
+the complete license text and copyright statement.
+
+Integrity & Provenance Notice:
+1. Original locked build artifacts and `SHA256SUMS.txt` remain unmodified to
+   preserve reproducible reference evidence and `PRODUCTION HOLD` governance.
+2. Additive integration code (`neural_research_kits/`), tests, CI workflow,
+   and license/notice files are tracked in `SHA256SUMS_REPO_INTEGRATION.txt`.
+3. Vendored research-kit files under `upgrades/neural_research_kits/vendor/`
+   are documented in `neural_research_kits/PROVENANCE.md` with per-file SHA-256
+   digests and contain no upstream `LICENSE` file; verify third-party
+   redistribution permissions separately if redistributing the vendored payload.
+4. No warranty is provided under GPL-3.0; all original gate statuses and
+   `PRODUCTION HOLD` governance labels remain in effect.

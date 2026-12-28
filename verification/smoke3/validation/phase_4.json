@@ -1,0 +1,178 @@
+{
+  "benchmarks": null,
+  "gate4_pass": false,
+  "gate4_status": "PARTIAL: QG2,QG3,QG4 pass; QG1 Windows replay pending and Linux target unexecuted",
+  "ovpp": {
+    "accepted_steps": 2,
+    "defect_trace": [
+      0.046815549,
+      0.028484386,
+      0.015956403
+    ],
+    "strict_descent": true
+  },
+  "qg1": {
+    "linux_target": "NOT_EXECUTED",
+    "note": "QG1 bit intentionally 0: gate requires 3x replay AND Windows/Linux targets; Linux unexecuted",
+    "status": "PENDING_REPLAY_RUN",
+    "windows_replay": null
+  },
+  "qg2": {
+    "all_rejected_with_E_closure": true,
+    "controls": {
+      "gaussian_iid": {
+        "admitted": false,
+        "d_r": 16,
+        "eta_ind": 1.034123,
+        "label": "T14",
+        "r2_holdout": -0.034123352,
+        "r2_train": 0.027981852,
+        "typed_error": "E_closure"
+      },
+      "nonautonomous_rank1_drift": {
+        "admitted": false,
+        "d_r": 1,
+        "eta_ind": 0.00243,
+        "label": "T14",
+        "r2_holdout": 0.997569599,
+        "r2_train": 0.997388464,
+        "typed_error": "E_closure"
+      },
+      "quadratic_closure_obstruction": {
+        "admitted": false,
+        "d_r": 1,
+        "eta_ind": 1.20589,
+        "label": "T14",
+        "r2_holdout": -0.205889584,
+        "r2_train": 0.985463895,
+        "typed_error": "E_closure"
+      },
+      "shuffled_time": {
+        "admitted": false,
+        "d_r": 2,
+        "eta_ind": 1.064524,
+        "label": "T14",
+        "r2_holdout": -0.06452399,
+        "r2_train": 0.006025001,
+        "typed_error": "E_closure"
+      }
+    },
+    "false_promotions": [],
+    "n_controls": 4,
+    "pass": true,
+    "t14_fixture_rejected": true
+  },
+  "qg3": {
+    "L_K": 0.0005211214058675451,
+    "ceiling": 4.77085777814379e-07,
+    "delta_inf_bound": 4.76837158203125e-07,
+    "measured_max_divergence": 4.601905225776193e-07,
+    "pass": true
+  },
+  "qg4": {
+    "pass": true,
+    "penrose": {
+      "all_pass": true,
+      "conditions": {
+        "MP_axiom1_P_PT_P_eq_P": true,
+        "MP_axiom2_PT_P_PT_eq_PT": true,
+        "MP_axiom3_P_PT_symmetric": true,
+        "MP_axiom4_PT_P_symmetric": true,
+        "P_is_idempotent_P2_eq_P": true,
+        "P_is_symmetric_PT_eq_P": true,
+        "residual_I_minus_P_symmetric_idempotent": true,
+        "trace_equals_rank_2": true
+      },
+      "matrix_P": [
+        [
+          "16/21",
+          "0",
+          "8/21",
+          "-4/21"
+        ],
+        [
+          "0",
+          "16/21",
+          "4/21",
+          "8/21"
+        ],
+        [
+          "8/21",
+          "4/21",
+          "5/21",
+          "0"
+        ],
+        [
+          "-4/21",
+          "8/21",
+          "0",
+          "5/21"
+        ]
+      ],
+      "method": "exact Fraction Gauss-Jordan over rational B (4x2); no floating point",
+      "rank": 2
+    },
+    "woodbury": {
+      "all_pass": true,
+      "inverse_of_2x2_S_exact": true,
+      "method": "exact Fraction arithmetic; (A+UV)^-1 == A^-1 - A^-1 U (I+V A^-1 U)^-1 V A^-1",
+      "residual_product_is_identity": true,
+      "woodbury_identity_exact": true
+    }
+  },
+  "stress_128_1e5": {
+    "K": 50,
+    "L_K_epoch": 0.9523220797036269,
+    "L_K_near_target": true,
+    "L_K_target": 0.95,
+    "b0": 20,
+    "coefficient": "1023/1024",
+    "epochs": 2000,
+    "final_absmax": 9.5367431640625e-06,
+    "hard_bit_cap": 4096,
+    "n_states": 128,
+    "peak_below_4096": true,
+    "peak_bit_width": 521,
+    "projection": "Pi_2b0",
+    "scope_note": "diagonal exact rational contraction fixture for bit-growth ceiling only; does not replace 3-state law shadowing audit",
+    "spectral_radius": 0.9990234375,
+    "ticks": 100000,
+    "ticks_per_second": 53735.137465631065,
+    "wall_seconds": 1.8609796999953687
+  },
+  "wnt1": {
+    "flags": 0,
+    "public_key_hex": "0b1524ceb27d2b4695c9011a4dd741361ffcae4ba44eedf3facbfe905a9aa299",
+    "qg_bits_int": 14,
+    "qg_bits_map": {
+      "QG1": false,
+      "QG2": true,
+      "QG3": true,
+      "QG4": true
+    },
+    "signature_hex": "ca5a2a51e41bb8adcf43cc29b5ee36b05c4edac32bc6f53d1b2b942161e18ba5142e12d9fda01b51bc93e04b2a6f38a8f39660bcd6864130f13ab0232d7f0803",
+    "signature_verified": true,
+    "size_bytes": 96,
+    "size_check": {
+      "PRP1": 80,
+      "RCP1": 96,
+      "WNT1": 96
+    },
+    "unpacked": {
+      "flags": 0,
+      "issued_epoch": 1000,
+      "law_sha256": "de87597d3f10669ccb00fc1d1718daf841bf051523373fdd32d3f6ccfa1bd915",
+      "magic": "WNT1",
+      "n_inputs": 1,
+      "n_outputs": 3,
+      "n_states": 3,
+      "qg_bits": 14,
+      "reserved0": 0,
+      "reserved1": "000000000000",
+      "version": 1,
+      "witness_sha256": "01019fcd493c75693d5575acae23badcb969d64d565a1ffe8fc3287f236ff08c"
+    },
+    "wnt1_hex": "574e543101000e000000e8030000000000000300010003000000de87597d3f10669ccb00fc1d1718daf841bf051523373fdd32d3f6ccfa1bd91501019fcd493c75693d5575acae23badcb969d64d565a1ffe8fc3287f236ff08c000000000000",
+    "wnt1_sha256": "f01a087ad10cb0ec44f7e9d501b76f0704d0b583f4432fefd30614e612403f3d"
+  }
+}

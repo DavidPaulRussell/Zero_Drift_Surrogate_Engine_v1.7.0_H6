@@ -1,0 +1,61 @@
+name: neural-kits-ci
+
+"on":
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: neural-kits-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Set up Node.js 18+
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - name: Install test dependencies
+        shell: bash
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest numpy pyyaml
+          if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+
+      - name: Print integration package version
+        run: python -m neural_research_kits version
+
+      - name: Verify vendored kit manifest, sidecar evidence and original checksums
+        run: python -m neural_research_kits verify
+
+      - name: Run read-only kit adapter and compare to stored deterministic output
+        run: python -m neural_research_kits apply --quiet --check-stored
+
+      - name: Run end-to-end static parse and integrity audit
+        run: python -m neural_research_kits audit --summary
+
+      - name: Run repository neural-kit integration tests
+        run: python -m pytest -q tests/test_neural_kits.py
+
+      - name: Run self-contained original B01 test suite
+        run: python -m pytest -q tests/test_b01.py

@@ -1,0 +1,326 @@
+[
+  {
+    "text": "Atlas copied Beacon.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        1
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "text": "Delta was copied by Cedar.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        0
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Beacon was absorbed by Atlas.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        1
+      ],
+      "beacon": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Delta was absorbed by Cedar.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Atlas supplemented Beacon.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "text": "Cedar supplemented Delta.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "text": "Beacon was filtered by Atlas.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Delta was filtered by Cedar.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Atlas pruned Beacon.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "text": "Cedar pruned Delta.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "text": "Beacon was toggled by Atlas.",
+    "before": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        1,
+        1
+      ]
+    },
+    "after": {
+      "atlas": [
+        0,
+        1,
+        0
+      ],
+      "beacon": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "text": "Delta was toggled by Cedar.",
+    "before": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        1,
+        0
+      ]
+    },
+    "after": {
+      "cedar": [
+        0,
+        1,
+        1
+      ],
+      "delta": [
+        0,
+        0,
+        1
+      ]
+    }
+  }
+]

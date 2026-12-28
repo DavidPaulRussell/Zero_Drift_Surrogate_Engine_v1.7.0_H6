@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "umf8s-b01/boundary.schema.json",
+  "title": "UMF8S-B01 Zero-Drift Surrogate Engine — Boundary & Interface Contract (RG2)",
+  "version": "1.0.0",
+  "status": "implemented_for_python_reference_pipeline; C11 ABI layout declared but uncompiled",
+  "ownership": {
+    "single_writer": "Tier A exact-rational state (kernel/QJournal) is the only writer of crystallized laws and QJournal state; Tier B/float paths are read-only consumers (epistemic separation of powers).",
+    "state_mutation_rule": "Tier A state mutates only during an epoch; on ANOMALY_MELT mutation halts immediately."
+  },
+  "inputs": {
+    "dataset": {
+      "required_arrays": {
+        "z": {"dtype": "float64", "shape": ["T+1", "D"], "bounds": {"T_min": 1000, "D_min": 1, "D_max": 128}, "semantics": "normalized observation trajectories, time-indexed"},
+        "u": {"dtype": "float64", "shape": ["T+1"], "bounds": {"T_min": 1000}, "semantics": "exogenous input signal"},
+        "y": {"dtype": "float64", "shape": ["T+1", "output_dim"], "bounds": {"output_dim_min": 1, "output_dim_max": 128}, "semantics": "observed outputs"}
+      },
+      "normalization": {"affine_scale_fitted_on": "crystallization_window_only", "metadata_required": ["mean_z", "scale_z", "u_scale", "y_mean", "y_scale"]},
+      "splits": {"order": "chronological", "crystallization": 0.60, "validation_shadowing": 0.25, "regime_shift_stress": 0.15},
+      "missing_values": "not permitted; loader must reject NaN/Inf with E_INPUT_NONFINITE",
+      "identity_ordering": "row t is the tuple (z_t, u_t, z_{t+1}, y_t); no shuffling outside negative controls"
+    },
+    "spec": {
+      "name": "attachment master prompt MPW-UMF-8S-001",
+      "limits": {
+        "u_format": {"states": [1, 128], "inputs": [1, 128], "outputs": [1, 128], "ticks_per_packet_max": 8192, "nonzero_terms_per_row_max": 4096, "stored_terms_per_packet_max": 32768, "explicit_zero_coefficients": "forbidden"},
+        "pnrg1": {"program_bytes_max": 4096, "stack_max": 16, "local_roles_max": 16, "scratch_max": 32, "arity": [1, 8], "repetition_stages_max": 32},
+        "q31_dyadic": {"form": "p / 2^b (reduced)", "bound": "|p| and 2^b <= 2^31 - 1", "b_max": 30}
+      }
+    }
+  },
+  "outputs": {
+    "law_umf": {
+      "description": "U-FORMAT law description",
+      "required_keys": ["format", "n_states", "n_inputs", "n_outputs", "latent", "readout", "terms", "spectral_radius_A0"],
+      "term_rule": "each term: {out:int, factors: subset of {x<i>, 'u'}, p:int nonzero, b:int 0..30}; coefficient = p/2^b"
+    },
+    "law_pnrg1": {"description": "PNRG1 v1 bytecode", "header_bytes": 24, "instruction_bytes": 12, "terminator": "HALT opcode 2", "sha256_required": true},
+    "warrant_wnt1": {"bytes": 96, "qg_bits": "bit0 QG1, bit1 QG2, bit2 QG3, bit3 QG4; unset bit = NOT PASSED", "signature": "detached Ed25519 over the 96-byte WNT1 blob (.sig file)"},
+    "checkpoint_rcp1": {"bytes": 96, "journal_record": "JSONL hash-chained record with full state, full 64-byte Ed25519 signature and rcp1 hex"},
+    "evidence_outputs": ["artifacts_digest.json", "component-run.json", "validation/phase_0..5.json", "validation/qg1_replay.json"]
+  },
+  "units": {"latent_state": "dimensionless normalized coordinates (affine z scaling recorded)", "coefficients": "rational p/2^b", "time": "tick index (integer)", "rounding": "nearest dyadic, ties-to-even"},
+  "absence_semantics": {
+    "unexecuted_gate": "OPEN (never inferred as PASS)",
+    "unavailable_environment": "BLOCKED with reason recorded (e.g., no C compiler; Linux target NOT_EXECUTED)",
+    "archive_reported_values": "labelled archive-reported; never used as this build's evidence"
+  },
+  "errors_ref": "contract/errors.json"
+}

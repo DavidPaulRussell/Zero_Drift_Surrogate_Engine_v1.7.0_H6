@@ -1,0 +1,401 @@
+{
+  "class_fixtures": {
+    "fixture_T10_markov": {
+      "admitted": true,
+      "d_r": 3,
+      "diagnostics": {
+        "D": 4,
+        "N": 480,
+        "bilinear_norm": 0.0,
+        "closure_leak": 0.0,
+        "d_r": 3,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 0.0,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": true,
+        "r2_holdout": 1.0,
+        "r2_train": 1.0,
+        "singular_values_top8": [
+          2.211788,
+          2.158834,
+          1.716615,
+          0.0
+        ],
+        "spectral_radius_A0": 0.500008655
+      },
+      "eta_ind": 0.0,
+      "expectation_met": true,
+      "expected": "T10",
+      "label": "T10",
+      "reason": "row-stochastic transition matrix verified",
+      "residual_witness": {
+        "note": "non-T4 class requires residual witness (erratum a)",
+        "residual_norm": 4.118656027116808e-12,
+        "sample_index": 0
+      },
+      "retraction_allowed": false,
+      "subtype": "markov_stochastic",
+      "typed_error": ""
+    },
+    "fixture_T11_bad_kkt": {
+      "admitted": true,
+      "d_r": 2,
+      "diagnostics": {
+        "D": 2,
+        "N": 400,
+        "bilinear_norm": 0.0,
+        "closure_leak": 0.0,
+        "d_r": 2,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 0.0,
+        "is_projection_original_space": true,
+        "is_row_stochastic_original_space": true,
+        "kkt_claim_rejected": true,
+        "kkt_precheck": {
+          "max_residual": 0.7500000000000004,
+          "n_checked": 400,
+          "ok": false,
+          "tol": 1e-08
+        },
+        "r2_holdout": 1.0,
+        "r2_train": 1.0,
+        "singular_values_top8": [
+          14.323863,
+          13.871084
+        ],
+        "spectral_radius_A0": 1.0
+      },
+      "eta_ind": 0.0,
+      "expectation_met": true,
+      "expected": "T1_T11_claim_rejected",
+      "label": "T4",
+      "reason": "A^2=A and A^T=A verified; Theorem J retraction applies",
+      "residual_witness": null,
+      "retraction_allowed": true,
+      "subtype": "orthogonal_projection",
+      "typed_error": ""
+    },
+    "fixture_T11_optimisation": {
+      "admitted": true,
+      "d_r": 2,
+      "diagnostics": {
+        "D": 2,
+        "N": 400,
+        "bilinear_norm": 0.0,
+        "closure_leak": 0.0,
+        "d_r": 2,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 0.0,
+        "is_projection_original_space": true,
+        "is_row_stochastic_original_space": true,
+        "kkt_precheck": {
+          "max_residual": 4.440892098500626e-16,
+          "n_checked": 400,
+          "ok": true,
+          "tol": 1e-08
+        },
+        "r2_holdout": 1.0,
+        "r2_train": 1.0,
+        "singular_values_top8": [
+          14.323863,
+          13.871084
+        ],
+        "spectral_radius_A0": 1.0
+      },
+      "eta_ind": 0.0,
+      "expectation_met": true,
+      "expected": "T11",
+      "label": "T11",
+      "reason": "admitted via KKT/Euler-Lagrange pre-check",
+      "residual_witness": {
+        "note": "non-T4 class requires explicit residual witness (erratum a)",
+        "residual_norm": 3.694524642172446e-13,
+        "sample_index": 0
+      },
+      "retraction_allowed": false,
+      "subtype": "constrained_optimisation",
+      "typed_error": ""
+    },
+    "fixture_T14_quadratic": {
+      "admitted": false,
+      "d_r": 1,
+      "diagnostics": {
+        "D": 1,
+        "N": 400,
+        "bilinear_norm": 0.0,
+        "closure_leak": 7.804573844201094e+26,
+        "d_r": 1,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 7.804573844201094e+26,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": -6.091137288958785e+23,
+        "r2_train": 0.985788605,
+        "singular_values_top8": [
+          0.292605
+        ],
+        "spectral_radius_A0": 0.431031014
+      },
+      "eta_ind": 6.091137288958785e+23,
+      "expectation_met": true,
+      "expected": "T14",
+      "label": "T14",
+      "reason": "r2_holdout -609113728895878466371584.0000 < 0.98; holdout_rel_residual 780457384420109391151235072.0000 > 0.02",
+      "residual_witness": null,
+      "retraction_allowed": false,
+      "subtype": "closure_obstruction",
+      "typed_error": "E_closure"
+    },
+    "fixture_T4_projection": {
+      "admitted": true,
+      "d_r": 4,
+      "diagnostics": {
+        "D": 4,
+        "N": 400,
+        "bilinear_norm": 0.0,
+        "closure_leak": 0.0,
+        "d_r": 4,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 1.443e-06,
+        "is_projection_original_space": true,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": 1.0,
+        "r2_train": 1.0,
+        "singular_values_top8": [
+          20.718837,
+          20.496458,
+          19.067687,
+          19.025783
+        ],
+        "spectral_radius_A0": 0.999999996
+      },
+      "eta_ind": 0.0,
+      "expectation_met": true,
+      "expected": "T4",
+      "label": "T4",
+      "reason": "A^2=A and A^T=A verified; Theorem J retraction applies",
+      "residual_witness": null,
+      "retraction_allowed": true,
+      "subtype": "orthogonal_projection",
+      "typed_error": ""
+    }
+  },
+  "fixtures_all_as_expected": true,
+  "gate1_pass": true,
+  "negative_controls": {
+    "control_gaussian_iid": {
+      "admitted": false,
+      "d_r": 16,
+      "diagnostics": {
+        "D": 16,
+        "N": 1000,
+        "bilinear_norm": 0.0,
+        "closure_leak": 1.016818557,
+        "d_r": 16,
+        "energy_top_dr": 1.0,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 1.016918557,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": -0.034123352,
+        "r2_train": 0.027981852,
+        "singular_values_top8": [
+          34.736085,
+          34.571031,
+          34.461527,
+          33.554949,
+          33.322069,
+          32.701029,
+          32.057705,
+          31.598735
+        ],
+        "spectral_radius_A0": 0.112359513
+      },
+      "eta_ind": 1.034123,
+      "label": "T14",
+      "reason": "r2_train 0.0280 < 0.98; r2_holdout -0.0341 < 0.98; holdout_rel_residual 1.0169 > 0.02",
+      "residual_witness": null,
+      "retraction_allowed": false,
+      "subtype": "closure_obstruction",
+      "typed_error": "E_closure"
+    },
+    "control_nonautonomous_rank1_drift": {
+      "admitted": false,
+      "d_r": 1,
+      "diagnostics": {
+        "D": 16,
+        "N": 1000,
+        "bilinear_norm": 0.0,
+        "closure_leak": 0.049199102,
+        "d_r": 1,
+        "energy_top_dr": 0.999950664,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 0.049299102,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": 0.997569599,
+        "r2_train": 0.997388464,
+        "singular_values_top8": [
+          22.303987,
+          0.127342,
+          0.059352,
+          0.041321,
+          0.029906,
+          0.024921,
+          0.022019,
+          0.015459
+        ],
+        "spectral_radius_A0": 0.99881956
+      },
+      "eta_ind": 0.00243,
+      "label": "T14",
+      "reason": "holdout_rel_residual 0.0493 > 0.02",
+      "residual_witness": null,
+      "retraction_allowed": false,
+      "subtype": "closure_obstruction",
+      "typed_error": "E_closure"
+    },
+    "control_quadratic_closure_obstruction": {
+      "admitted": false,
+      "d_r": 1,
+      "diagnostics": {
+        "D": 16,
+        "N": 1000,
+        "bilinear_norm": 0.0,
+        "closure_leak": 1.09803004,
+        "d_r": 1,
+        "energy_top_dr": 0.998261856,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 1.09813004,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": -0.205889584,
+        "r2_train": 0.985463895,
+        "singular_values_top8": [
+          0.293084,
+          0.003543,
+          0.003435,
+          0.003382,
+          0.003338,
+          0.003299,
+          0.003274,
+          0.003188
+        ],
+        "spectral_radius_A0": 0.430946373
+      },
+      "eta_ind": 1.20589,
+      "label": "T14",
+      "reason": "r2_holdout -0.2059 < 0.98; holdout_rel_residual 1.0981 > 0.02",
+      "residual_witness": null,
+      "retraction_allowed": false,
+      "subtype": "closure_obstruction",
+      "typed_error": "E_closure"
+    },
+    "control_shuffled_time": {
+      "admitted": false,
+      "d_r": 2,
+      "diagnostics": {
+        "D": 16,
+        "N": 1000,
+        "bilinear_norm": 0.0,
+        "closure_leak": 1.031657719,
+        "d_r": 2,
+        "energy_top_dr": 0.997466345,
+        "eps_star": 0.0001,
+        "eta_stability": 0.01,
+        "holdout_rel_residual": 1.031757719,
+        "is_projection_original_space": false,
+        "is_row_stochastic_original_space": false,
+        "r2_holdout": -0.06452399,
+        "r2_train": 0.006025001,
+        "singular_values_top8": [
+          1186.425888,
+          104.924417,
+          60.025461,
+          0.421441,
+          0.327532,
+          0.123523,
+          0.109941,
+          0.085333
+        ],
+        "spectral_radius_A0": 0.027509523
+      },
+      "eta_ind": 1.064524,
+      "label": "T14",
+      "reason": "r2_train 0.0060 < 0.98; r2_holdout -0.0645 < 0.98; holdout_rel_residual 1.0318 > 0.02",
+      "residual_witness": null,
+      "retraction_allowed": false,
+      "subtype": "closure_obstruction",
+      "typed_error": "E_closure"
+    }
+  },
+  "negative_controls_all_E_closure": true,
+  "positive_benchmark": {
+    "admitted": true,
+    "d_r": 3,
+    "diagnostics": {
+      "D": 16,
+      "N": 600,
+      "bilinear_norm": 0.15573451,
+      "closure_leak": 0.008056045,
+      "d_r": 3,
+      "energy_top_dr": 0.999977562,
+      "eps_star": 0.0001,
+      "eta_stability": 0.01,
+      "holdout_rel_residual": 0.008156045,
+      "is_projection_original_space": false,
+      "is_row_stochastic_original_space": false,
+      "r2_holdout": 0.999933479,
+      "r2_train": 0.999959696,
+      "singular_values_top8": [
+        90.278133,
+        29.347261,
+        24.256578,
+        0.326897,
+        0.25743,
+        0.096392,
+        0.083488,
+        0.067085
+      ],
+      "spectral_radius_A0": 0.830638392
+    },
+    "eta_ind": 6.7e-05,
+    "label": "T1",
+    "reason": "linear-in-state dynamics closed within eps*; bilinear input terms present",
+    "residual_witness": {
+      "bilinear_norm": 0.15573451,
+      "d_r": 3,
+      "exact_next_latent": [
+        -16.008246503,
+        5.819314994,
+        8.998913029
+      ],
+      "input_u": 0.3728018400153589,
+      "note": "residual witness required: non-T4 or T1 with non-linear input terms",
+      "predicted_next_latent": [
+        -16.007469406,
+        5.811554555,
+        8.989108734
+      ],
+      "residual_norm": 0.012528068,
+      "sample_index": 0,
+      "theorem_j_retraction_scope": "T4 and pure-linear T1 with dim <= 3x3 only"
+    },
+    "retraction_allowed": false,
+    "subtype": "bilinear_input",
+    "typed_error": ""
+  }
+}

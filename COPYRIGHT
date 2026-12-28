@@ -1,0 +1,23 @@
+B01_Zero_Drift_Surrogate_Engine (UMF8S-B01 Zero-Drift Surrogate Engine)
+Copyright (C) 2026 RUSSELL PHILIP SMITHSON
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program in the `LICENSE` file. If not, see <https://www.gnu.org/licenses/>.
+
+Scope & Third-Party Provenance Note:
+- Original B01 engine implementation, integration layer (`neural_research_kits/`),
+  tests, CI workflow, documentation, and hardening revisions (through v1.7.0 / H6):
+  Copyright (C) 2026 RUSSELL PHILIP SMITHSON, licensed under GNU GPL v3.0.
+- Vendored neural research kit payloads under `upgrades/neural_research_kits/vendor/`
+  carry their own provenance hashes in `neural_research_kits/PROVENANCE.md` and
+  do not include an upstream `LICENSE` file; confirm redistribution rights for
+  those vendored files before publishing them externally.

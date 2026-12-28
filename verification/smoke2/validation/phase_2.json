@@ -1,0 +1,353 @@
+{
+  "crystallization": {
+    "d_r": 3,
+    "dropped_zero_terms": [],
+    "eta_stability": 0.01,
+    "krylov_iters": [
+      {
+        "k": 0,
+        "rel_residual": 0.007007533,
+        "rho_k": 0.0,
+        "rows_P": 3,
+        "terminated": true
+      }
+    ],
+    "ovpp": {
+      "accepted_steps": 2,
+      "defect_trace": [
+        0.066815549,
+        0.053484386,
+        0.055956403
+      ],
+      "final_defect": 0.055956403,
+      "initial_defect": 0.066815549,
+      "iterations": [
+        {
+          "action": "S0_linear_affine",
+          "alpha": 0,
+          "closure_leak": 0.0,
+          "defect": 0.066815549,
+          "n_terms": 4,
+          "rel_residual": 0.049194764,
+          "term_ratio": 0.5
+        },
+        {
+          "action": "S1_add_input_terms",
+          "alpha": 1,
+          "closure_leak": 0.0,
+          "defect": 0.053484386,
+          "n_terms": 5,
+          "rel_residual": 0.026158102,
+          "term_ratio": 0.625
+        },
+        {
+          "action": "S2_add_bilinear_terms",
+          "alpha": 2,
+          "closure_leak": 0.0,
+          "defect": 0.055956403,
+          "n_terms": 8,
+          "rel_residual": 0.007007533,
+          "term_ratio": 1.0
+        }
+      ],
+      "stlsq": {
+        "gamma": 0.002,
+        "note": "no full-basis coefficient below gamma",
+        "pruned": false,
+        "pruned_columns": [],
+        "pruned_factors": []
+      },
+      "strict_descent": false,
+      "weights": {
+        "closure_leak": 0.1,
+        "residual": 0.85,
+        "term_ratio": 0.05
+      }
+    },
+    "pnrg1": {
+      "bytes": 324,
+      "compiler29": {
+        "dead_rows": [],
+        "rows_removed": 0
+      },
+      "n_instr": 25,
+      "n_terms": 24,
+      "sha256": "c4879f73ea7601ae6f3c8a1a8de0c75da585619ddbd8c65914df1970be3eb2e5",
+      "typing": {
+        "classes": [
+          "Q",
+          "Ref(iota_input)",
+          "Ref(sigma_0)",
+          "Ref(sigma_1)",
+          "Ref(sigma_2)"
+        ],
+        "dynamic_fallbacks": 0,
+        "errors": [],
+        "instructions_typed": 24,
+        "ok": true,
+        "type_classes": 5
+      },
+      "u_format_problems": [],
+      "u_format_valid": true
+    },
+    "quantization": {
+      "max_abs_error": 1.886425308936235e-05,
+      "max_b": 24,
+      "rel_tol": 2e-05,
+      "terms": [
+        {
+          "abs_error": 1.580910389986645e-05,
+          "b": 14,
+          "factors": [
+            "x0"
+          ],
+          "float": 0.8100133676976499,
+          "out": 0,
+          "p": 13271
+        },
+        {
+          "abs_error": 1.0280944787856988e-05,
+          "b": 15,
+          "factors": [
+            "x1"
+          ],
+          "float": 0.030904025695837143,
+          "out": 0,
+          "p": 1013
+        },
+        {
+          "abs_error": 4.016227744159384e-06,
+          "b": 15,
+          "factors": [
+            "x2"
+          ],
+          "float": 0.01467493885038084,
+          "out": 0,
+          "p": 481
+        },
+        {
+          "abs_error": 6.046890898926682e-06,
+          "b": 14,
+          "factors": [
+            "x0",
+            "u"
+          ],
+          "float": 0.05401006639035107,
+          "out": 0,
+          "p": 885
+        },
+        {
+          "abs_error": 5.7460707975206735e-06,
+          "b": 12,
+          "factors": [
+            "x1",
+            "u"
+          ],
+          "float": -0.0036563633042024793,
+          "out": 0,
+          "p": -15
+        },
+        {
+          "abs_error": 1.1151862128295012e-05,
+          "b": 12,
+          "factors": [
+            "x2",
+            "u"
+          ],
+          "float": 0.004139238762871705,
+          "out": 0,
+          "p": 17
+        },
+        {
+          "abs_error": 1.5507513977386367e-06,
+          "b": 15,
+          "factors": [
+            "u"
+          ],
+          "float": 1.4001785527045227,
+          "out": 0,
+          "p": 45881
+        },
+        {
+          "abs_error": 5.499648208506791e-06,
+          "b": 13,
+          "factors": [],
+          "float": -0.1055963199607085,
+          "out": 0,
+          "p": -865
+        },
+        {
+          "abs_error": 6.5271132020094935e-06,
+          "b": 15,
+          "factors": [
+            "x0"
+          ],
+          "float": 0.202429622816327,
+          "out": 1,
+          "p": 6633
+        },
+        {
+          "abs_error": 1.8863618110542824e-05,
+          "b": 11,
+          "factors": [
+            "x1"
+          ],
+          "float": 0.5951959801318895,
+          "out": 1,
+          "p": 1219
+        },
+        {
+          "abs_error": 3.5331724457590696e-06,
+          "b": 15,
+          "factors": [
+            "x2"
+          ],
+          "float": -0.02176256637557076,
+          "out": 1,
+          "p": -713
+        },
+        {
+          "abs_error": 8.807255451576124e-06,
+          "b": 15,
+          "factors": [
+            "x0",
+            "u"
+          ],
+          "float": 0.015969500614826576,
+          "out": 1,
+          "p": 523
+        },
+        {
+          "abs_error": 8.382716793625677e-06,
+          "b": 15,
+          "factors": [
+            "x1",
+            "u"
+          ],
+          "float": 0.06705550185741863,
+          "out": 1,
+          "p": 2197
+        },
+        {
+          "abs_error": 5.54882144192248e-06,
+          "b": 14,
+          "factors": [
+            "x2",
+            "u"
+          ],
+          "float": 0.07573908008480808,
+          "out": 1,
+          "p": 1241
+        },
+        {
+          "abs_error": 1.7230248095634337e-05,
+          "b": 8,
+          "factors": [
+            "u"
+          ],
+          "float": -1.3945484802480956,
+          "out": 1,
+          "p": -357
+        },
+        {
+          "abs_error": 1.8288810285102888e-06,
+          "b": 15,
+          "factors": [],
+          "float": -0.0036907980720964897,
+          "out": 1,
+          "p": -121
+        },
+        {
+          "abs_error": 1.3595831419355164e-05,
+          "b": 14,
+          "factors": [
+            "x0"
+          ],
+          "float": -0.08735490442516936,
+          "out": 2,
+          "p": -1431
+        },
+        {
+          "abs_error": 7.609645741146753e-06,
+          "b": 15,
+          "factors": [
+            "x1"
+          ],
+          "float": -0.03572847433863385,
+          "out": 2,
+          "p": -1171
+        },
+        {
+          "abs_error": 1.0593982704532046e-05,
+          "b": 13,
+          "factors": [
+            "x2"
+          ],
+          "float": 0.5926407732047955,
+          "out": 2,
+          "p": 4855
+        },
+        {
+          "abs_error": 1.0893885931971548e-05,
+          "b": 14,
+          "factors": [
+            "x0",
+            "u"
+          ],
+          "float": 0.04900033658281803,
+          "out": 2,
+          "p": 803
+        },
+        {
+          "abs_error": 1.0896303396342594e-05,
+          "b": 14,
+          "factors": [
+            "x1",
+            "u"
+          ],
+          "float": -0.028004240415353657,
+          "out": 2,
+          "p": -459
+        },
+        {
+          "abs_error": 7.6224900106142135e-06,
+          "b": 15,
+          "factors": [
+            "x2",
+            "u"
+          ],
+          "float": 0.08736420368186439,
+          "out": 2,
+          "p": 2863
+        },
+        {
+          "abs_error": 1.582246897835482e-06,
+          "b": 15,
+          "factors": [
+            "u"
+          ],
+          "float": 0.8621505173624772,
+          "out": 2,
+          "p": 28251
+        },
+        {
+          "abs_error": 1.886425308936235e-05,
+          "b": 14,
+          "factors": [],
+          "float": -0.15425470409683936,
+          "out": 2,
+          "p": -2527
+        }
+      ]
+    },
+    "readout_r2": 0.999995049085364,
+    "ridge_lambda": 1e-10,
+    "signal_energy_captured": 0.9999775619629924,
+    "spectral_ok": true,
+    "spectral_radius_A0": 0.8306316232889954,
+    "stlsq_gamma": 0.002
+  },
+  "gate2_pass": true,
+  "law_sha256": "de87597d3f10669ccb00fc1d1718daf841bf051523373fdd32d3f6ccfa1bd915",
+  "readout_r2": 0.999995049085364
+}

@@ -1,0 +1,6 @@
+{"hash":"72a22e23304b482b0b55d5fcf944955b460bd48f4c8fa5203f1f946f6c57ae63","payload":{"epoch":0,"kind":"epoch_receipt","state":"0/2^12"},"prev":"0000000000000000000000000000000000000000000000000000000000000000","seq":0}
+{"hash":"d75a2a4f4c6fff89341abf0f20479fa8f30e2531176c215f27e03b3b0c80007c","payload":{"epoch":1,"kind":"epoch_receipt","state":"1/2^12"},"prev":"72a22e23304b482b0b55d5fcf944955b460bd48f4c8fa5203f1f946f6c57ae63","seq":1}
+{"hash":"30a74a97068ebad7884cd61cab716e87db36adc189f656b84b9df38c6cdc8945","payload":{"epoch":2,"kind":"epoch_receipt","state":"2/2^12"},"prev":"d75a2a4f4c6fff89341abf0f20479fa8f30e2531176c215f27e03b3b0c80007c","seq":2}
+{"hash":"f349104a8fc67154f9c7188de108ad7682d3399c9634585aafc5a5af98dd146f","payload":{"epoch":3,"kind":"epoch_receipt","state":"3/2^12"},"prev":"30a74a97068ebad7884cd61cab716e87db36adc189f656b84b9df38c6cdc8945","seq":3}
+{"hash":"c0c2d392a4b9ced31167db3dd04b3e56194bbda5369fd77a646ea106026aa7d8","payload":{"epoch":4,"kind":"epoch_receipt","state":"4/2^12"},"prev":"f349104a8fc67154f9c7188de108ad7682d3399c9634585aafc5a5af98dd146f","seq":4}
+{"hash":"d3652bfacdc5cc3792dcefeadf8692735be9dfd4a8cfb64af05210236bf05a05","payload":{"epoch":5,"kind":"epoch_receipt","state":"5/2^12"},"prev":"c0c2d392a4b9ced31167db3dd04b3e56194bbda5369fd77a646ea106026aa7d8","seq":5}

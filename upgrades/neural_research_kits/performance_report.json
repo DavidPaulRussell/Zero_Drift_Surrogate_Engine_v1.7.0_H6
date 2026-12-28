@@ -1,0 +1,42 @@
+{
+  "schema": "neural-upgrade-performance/v1",
+  "build": "B01_Zero_Drift_Surrogate_Engine",
+  "workload_source": "fixture_digest_derived_vectors",
+  "vectors": 20,
+  "fixture_parity_vectors": 20,
+  "evaluations_per_trial": 30000,
+  "trials": 3,
+  "affine_law_terms": 6,
+  "baseline_kind": "generic Python per-call term loop (core.py AffineLaw.evaluate equivalent)",
+  "upgraded_kind": "straight-line specialized Python evaluator with memo cache",
+  "bit_exact_parity": true,
+  "compiled_source_lines": 8,
+  "memo_cache_max_entries_used": 20,
+  "baseline_seconds_median": 0.042999,
+  "compiled_seconds_median": 0.019103,
+  "cached_seconds_median": 0.004345,
+  "baseline_qps": 697689.0,
+  "compiled_qps": 1570425.7,
+  "cached_qps": 6904646.8,
+  "speedup_compiled_vs_baseline": 2.251,
+  "speedup_cached_vs_baseline": 9.896,
+  "baseline_runs_seconds": [
+    0.042999,
+    0.043918,
+    0.038611
+  ],
+  "compiled_runs_seconds": [
+    0.019291,
+    0.018906,
+    0.019103
+  ],
+  "cached_runs_seconds": [
+    0.004372,
+    0.004345,
+    0.004335
+  ],
+  "python_version": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "kit_application_node_wall_ms": 1099.01,
+  "node_version": "v26.13.1"
+}

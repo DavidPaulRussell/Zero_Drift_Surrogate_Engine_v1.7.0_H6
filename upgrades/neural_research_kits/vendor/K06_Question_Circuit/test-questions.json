@@ -1,0 +1,2972 @@
+[
+  {
+    "text": "Does Atlas still list the key?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is the key currently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Atlas still lists the key?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the key is currently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas still lists the key?",
+    "route": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the key is currently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Did Atlas recently list the key?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Was the key recently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Atlas recently listed the key?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the key was recently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas recently listed the key?",
+    "route": [
+      0,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the key was recently listed in Atlas?",
+    "route": [
+      0,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Did Beacon ever list the key?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Has the key ever been listed in Beacon?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Beacon ever listed the key?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the key has ever been listed in Beacon?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon ever listed the key?",
+    "route": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the key has ever been listed in Beacon?",
+    "route": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Did Cedar ever erase the key?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Has the key ever been erased from Cedar?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Cedar ever erased the key?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the key has ever been erased from Cedar?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar ever erased the key?",
+    "route": [
+      0,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the key has ever been erased from Cedar?",
+    "route": [
+      0,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Did Delta list the key again?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Was the key listed again in Delta?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Delta listed the key again?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the key was listed again in Delta?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta listed the key again?",
+    "route": [
+      0,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the key was listed again in Delta?",
+    "route": [
+      0,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Did Atlas list the coin again?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Was the coin listed again in Atlas?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Atlas listed the coin again?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the coin was listed again in Atlas?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas listed the coin again?",
+    "route": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the coin was listed again in Atlas?",
+    "route": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Does Beacon still list the coin?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is the coin currently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Beacon still lists the coin?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the coin is currently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon still lists the coin?",
+    "route": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the coin is currently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Did Beacon recently list the coin?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Was the coin recently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Beacon recently listed the coin?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the coin was recently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon recently listed the coin?",
+    "route": [
+      1,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the coin was recently listed in Beacon?",
+    "route": [
+      1,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Did Cedar ever list the coin?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Has the coin ever been listed in Cedar?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Cedar ever listed the coin?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the coin has ever been listed in Cedar?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar ever listed the coin?",
+    "route": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the coin has ever been listed in Cedar?",
+    "route": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Did Delta ever erase the coin?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Has the coin ever been erased from Delta?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Delta ever erased the coin?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the coin has ever been erased from Delta?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta ever erased the coin?",
+    "route": [
+      1,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the coin has ever been erased from Delta?",
+    "route": [
+      1,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Did Atlas ever erase the map?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Has the map ever been erased from Atlas?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Atlas ever erased the map?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the map has ever been erased from Atlas?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas ever erased the map?",
+    "route": [
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the map has ever been erased from Atlas?",
+    "route": [
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Did Beacon list the map again?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Was the map listed again in Beacon?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Beacon listed the map again?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the map was listed again in Beacon?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon listed the map again?",
+    "route": [
+      2,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the map was listed again in Beacon?",
+    "route": [
+      2,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Does Cedar still list the map?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is the map currently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Cedar still lists the map?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the map is currently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar still lists the map?",
+    "route": [
+      2,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the map is currently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Did Cedar recently list the map?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Was the map recently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Cedar recently listed the map?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the map was recently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar recently listed the map?",
+    "route": [
+      2,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the map was recently listed in Cedar?",
+    "route": [
+      2,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Did Delta ever list the map?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Has the map ever been listed in Delta?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that Delta ever listed the map?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it true that the map has ever been listed in Delta?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta ever listed the map?",
+    "route": [
+      2,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Is it false that the map has ever been listed in Delta?",
+    "route": [
+      2,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the key ever listed?",
+    "route": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the key was ever listed?",
+    "route": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever listed the key?",
+    "route": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever listed in Atlas?",
+    "route": [
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Atlas, was the key ever erased?",
+    "route": [
+      0,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Atlas the key was ever erased?",
+    "route": [
+      0,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever erased the key?",
+    "route": [
+      0,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever erased from Atlas?",
+    "route": [
+      0,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the key listed again?",
+    "route": [
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the key was listed again?",
+    "route": [
+      0,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the key again?",
+    "route": [
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas has listed the key again?",
+    "route": [
+      0,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, is the key still listed?",
+    "route": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the key is still listed?",
+    "route": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Beacon currently list the key?",
+    "route": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon currently lists the key?",
+    "route": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "From Beacon, was the key ever erased?",
+    "route": [
+      0,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Beacon the key was ever erased?",
+    "route": [
+      0,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever erased the key?",
+    "route": [
+      0,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever erased from Beacon?",
+    "route": [
+      0,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the key listed again?",
+    "route": [
+      0,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the key was listed again?",
+    "route": [
+      0,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the key again?",
+    "route": [
+      0,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon has listed the key again?",
+    "route": [
+      0,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the key recently listed?",
+    "route": [
+      0,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the key was recently listed?",
+    "route": [
+      0,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the key recently?",
+    "route": [
+      0,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon listed the key recently?",
+    "route": [
+      0,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, is the key still listed?",
+    "route": [
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the key is still listed?",
+    "route": [
+      0,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Cedar currently list the key?",
+    "route": [
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar currently lists the key?",
+    "route": [
+      0,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the key ever listed?",
+    "route": [
+      0,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the key was ever listed?",
+    "route": [
+      0,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever listed the key?",
+    "route": [
+      0,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever listed in Cedar?",
+    "route": [
+      0,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the key listed again?",
+    "route": [
+      0,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the key was listed again?",
+    "route": [
+      0,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the key again?",
+    "route": [
+      0,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar has listed the key again?",
+    "route": [
+      0,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the key recently listed?",
+    "route": [
+      0,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the key was recently listed?",
+    "route": [
+      0,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the key recently?",
+    "route": [
+      0,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar listed the key recently?",
+    "route": [
+      0,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, is the key still listed?",
+    "route": [
+      0,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the key is still listed?",
+    "route": [
+      0,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Delta currently list the key?",
+    "route": [
+      0,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta currently lists the key?",
+    "route": [
+      0,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the key ever listed?",
+    "route": [
+      0,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the key was ever listed?",
+    "route": [
+      0,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever listed the key?",
+    "route": [
+      0,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever listed in Delta?",
+    "route": [
+      0,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Delta, was the key ever erased?",
+    "route": [
+      0,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Delta the key was ever erased?",
+    "route": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever erased the key?",
+    "route": [
+      0,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever erased from Delta?",
+    "route": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the key recently listed?",
+    "route": [
+      0,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the key was recently listed?",
+    "route": [
+      0,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the key recently?",
+    "route": [
+      0,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta listed the key recently?",
+    "route": [
+      0,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, is the coin still listed?",
+    "route": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the coin is still listed?",
+    "route": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Atlas currently list the coin?",
+    "route": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas currently lists the coin?",
+    "route": [
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the coin ever listed?",
+    "route": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the coin was ever listed?",
+    "route": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever listed the coin?",
+    "route": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever listed in Atlas?",
+    "route": [
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Atlas, was the coin ever erased?",
+    "route": [
+      1,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Atlas the coin was ever erased?",
+    "route": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever erased the coin?",
+    "route": [
+      1,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever erased from Atlas?",
+    "route": [
+      1,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the coin recently listed?",
+    "route": [
+      1,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the coin was recently listed?",
+    "route": [
+      1,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the coin recently?",
+    "route": [
+      1,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas listed the coin recently?",
+    "route": [
+      1,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the coin ever listed?",
+    "route": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the coin was ever listed?",
+    "route": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever listed the coin?",
+    "route": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever listed in Beacon?",
+    "route": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Beacon, was the coin ever erased?",
+    "route": [
+      1,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Beacon the coin was ever erased?",
+    "route": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever erased the coin?",
+    "route": [
+      1,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever erased from Beacon?",
+    "route": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the coin listed again?",
+    "route": [
+      1,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the coin was listed again?",
+    "route": [
+      1,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the coin again?",
+    "route": [
+      1,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon has listed the coin again?",
+    "route": [
+      1,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, is the coin still listed?",
+    "route": [
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the coin is still listed?",
+    "route": [
+      1,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Cedar currently list the coin?",
+    "route": [
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar currently lists the coin?",
+    "route": [
+      1,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "From Cedar, was the coin ever erased?",
+    "route": [
+      1,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Cedar the coin was ever erased?",
+    "route": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever erased the coin?",
+    "route": [
+      1,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever erased from Cedar?",
+    "route": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the coin listed again?",
+    "route": [
+      1,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the coin was listed again?",
+    "route": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the coin again?",
+    "route": [
+      1,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar has listed the coin again?",
+    "route": [
+      1,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the coin recently listed?",
+    "route": [
+      1,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the coin was recently listed?",
+    "route": [
+      1,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the coin recently?",
+    "route": [
+      1,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar listed the coin recently?",
+    "route": [
+      1,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, is the coin still listed?",
+    "route": [
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the coin is still listed?",
+    "route": [
+      1,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Delta currently list the coin?",
+    "route": [
+      1,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta currently lists the coin?",
+    "route": [
+      1,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the coin ever listed?",
+    "route": [
+      1,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the coin was ever listed?",
+    "route": [
+      1,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever listed the coin?",
+    "route": [
+      1,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever listed in Delta?",
+    "route": [
+      1,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the coin listed again?",
+    "route": [
+      1,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the coin was listed again?",
+    "route": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the coin again?",
+    "route": [
+      1,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta has listed the coin again?",
+    "route": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the coin recently listed?",
+    "route": [
+      1,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the coin was recently listed?",
+    "route": [
+      1,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the coin recently?",
+    "route": [
+      1,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta listed the coin recently?",
+    "route": [
+      1,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, is the map still listed?",
+    "route": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the map is still listed?",
+    "route": [
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Atlas currently list the map?",
+    "route": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas currently lists the map?",
+    "route": [
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the map ever listed?",
+    "route": [
+      2,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the map was ever listed?",
+    "route": [
+      2,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever listed the map?",
+    "route": [
+      2,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever listed in Atlas?",
+    "route": [
+      2,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the map listed again?",
+    "route": [
+      2,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the map was listed again?",
+    "route": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the map again?",
+    "route": [
+      2,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas has listed the map again?",
+    "route": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the map recently listed?",
+    "route": [
+      2,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the map was recently listed?",
+    "route": [
+      2,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the map recently?",
+    "route": [
+      2,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas listed the map recently?",
+    "route": [
+      2,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, is the map still listed?",
+    "route": [
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the map is still listed?",
+    "route": [
+      2,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Beacon currently list the map?",
+    "route": [
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon currently lists the map?",
+    "route": [
+      2,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the map ever listed?",
+    "route": [
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the map was ever listed?",
+    "route": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever listed the map?",
+    "route": [
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever listed in Beacon?",
+    "route": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Beacon, was the map ever erased?",
+    "route": [
+      2,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Beacon the map was ever erased?",
+    "route": [
+      2,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever erased the map?",
+    "route": [
+      2,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever erased from Beacon?",
+    "route": [
+      2,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the map recently listed?",
+    "route": [
+      2,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the map was recently listed?",
+    "route": [
+      2,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the map recently?",
+    "route": [
+      2,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon listed the map recently?",
+    "route": [
+      2,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the map ever listed?",
+    "route": [
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the map was ever listed?",
+    "route": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever listed the map?",
+    "route": [
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever listed in Cedar?",
+    "route": [
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Cedar, was the map ever erased?",
+    "route": [
+      2,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Cedar the map was ever erased?",
+    "route": [
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever erased the map?",
+    "route": [
+      2,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever erased from Cedar?",
+    "route": [
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the map listed again?",
+    "route": [
+      2,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the map was listed again?",
+    "route": [
+      2,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the map again?",
+    "route": [
+      2,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar has listed the map again?",
+    "route": [
+      2,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, is the map still listed?",
+    "route": [
+      2,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the map is still listed?",
+    "route": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Delta currently list the map?",
+    "route": [
+      2,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta currently lists the map?",
+    "route": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "From Delta, was the map ever erased?",
+    "route": [
+      2,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Delta the map was ever erased?",
+    "route": [
+      2,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever erased the map?",
+    "route": [
+      2,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever erased from Delta?",
+    "route": [
+      2,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the map listed again?",
+    "route": [
+      2,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the map was listed again?",
+    "route": [
+      2,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the map again?",
+    "route": [
+      2,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta has listed the map again?",
+    "route": [
+      2,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the map recently listed?",
+    "route": [
+      2,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the map was recently listed?",
+    "route": [
+      2,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the map recently?",
+    "route": [
+      2,
+      3,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta listed the map recently?",
+    "route": [
+      2,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, is the key still listed?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the key is still listed?",
+    "route": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Atlas currently list the key?",
+    "route": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas currently lists the key?",
+    "route": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the key recently listed?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the key was recently listed?",
+    "route": [
+      0,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the key recently?",
+    "route": [
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas listed the key recently?",
+    "route": [
+      0,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the key ever listed?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the key was ever listed?",
+    "route": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon ever listed the key?",
+    "route": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever listed in Beacon?",
+    "route": [
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Cedar, was the key ever erased?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Cedar the key was ever erased?",
+    "route": [
+      0,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever erased the key?",
+    "route": [
+      0,
+      2,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the key was ever erased from Cedar?",
+    "route": [
+      0,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the key listed again?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the key was listed again?",
+    "route": [
+      0,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta listed the key again?",
+    "route": [
+      0,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Delta has listed the key again?",
+    "route": [
+      0,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Atlas, was the coin listed again?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Atlas the coin was listed again?",
+    "route": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas listed the coin again?",
+    "route": [
+      1,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Atlas has listed the coin again?",
+    "route": [
+      1,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, is the coin still listed?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the coin is still listed?",
+    "route": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Beacon currently list the coin?",
+    "route": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon currently lists the coin?",
+    "route": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the coin recently listed?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the coin was recently listed?",
+    "route": [
+      1,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the coin recently?",
+    "route": [
+      1,
+      1,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon listed the coin recently?",
+    "route": [
+      1,
+      1,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the coin ever listed?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the coin was ever listed?",
+    "route": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar ever listed the coin?",
+    "route": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever listed in Cedar?",
+    "route": [
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "From Delta, was the coin ever erased?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Delta the coin was ever erased?",
+    "route": [
+      1,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever erased the coin?",
+    "route": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the coin was ever erased from Delta?",
+    "route": [
+      1,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "From Atlas, was the map ever erased?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that from Atlas the map was ever erased?",
+    "route": [
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "Has Atlas ever erased the map?",
+    "route": [
+      2,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever erased from Atlas?",
+    "route": [
+      2,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "text": "In Beacon, was the map listed again?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Beacon the map was listed again?",
+    "route": [
+      2,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "Has Beacon listed the map again?",
+    "route": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Beacon has listed the map again?",
+    "route": [
+      2,
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, is the map still listed?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the map is still listed?",
+    "route": [
+      2,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "Does Cedar currently list the map?",
+    "route": [
+      2,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar currently lists the map?",
+    "route": [
+      2,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "text": "In Cedar, was the map recently listed?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Cedar the map was recently listed?",
+    "route": [
+      2,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "Has Cedar listed the map recently?",
+    "route": [
+      2,
+      2,
+      4,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that Cedar listed the map recently?",
+    "route": [
+      2,
+      2,
+      4,
+      1
+    ]
+  },
+  {
+    "text": "In Delta, was the map ever listed?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that in Delta the map was ever listed?",
+    "route": [
+      2,
+      3,
+      1,
+      1
+    ]
+  },
+  {
+    "text": "Has Delta ever listed the map?",
+    "route": [
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "text": "Is it false that the map was ever listed in Delta?",
+    "route": [
+      2,
+      3,
+      1,
+      1
+    ]
+  }
+]

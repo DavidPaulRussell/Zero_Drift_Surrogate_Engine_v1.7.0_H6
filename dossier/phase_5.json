@@ -1,0 +1,105 @@
+{
+  "abi": {
+    "c11_compile_tested": false,
+    "compilers_available": {
+      "cl": null,
+      "clang": null,
+      "clang-cl": null,
+      "g++": null,
+      "gcc": null
+    },
+    "header_exists": true,
+    "header_has_static_asserts": true,
+    "ipc_latency_measured": false,
+    "python_sizes": {
+      "PRP1": 80,
+      "RCP1": 96,
+      "WNT1": 96
+    },
+    "status": "BLOCKED: C11 compilation and <10us IPC latency test could not be run (no C compiler in environment)"
+  },
+  "complete_items": [
+    "qjournal_crash_injection_SCA74",
+    "mf31rp_scaleout_SCA76_fixture"
+  ],
+  "gate5": {
+    "items": {
+      "abi_header_and_sizes": "PARTIAL (header + Python layout verified; C11 compile BLOCKED)",
+      "c11_inner_fma_port_and_ipc_latency_SCA73": "BLOCKED (no C compiler; Windows/Linux IPC not measured)",
+      "mf31rp_scaleout_128_states_1e5_ticks_SCA76": "PASS",
+      "qjournal_crash_injection_SCA74": "PASS (Python QJournal torn-tail, crash-kill subprocess, tamper+rollback)",
+      "supported_os_targets": "PARTIAL (Windows x64 executed; Linux x86-64 NOT_EXECUTED)"
+    },
+    "phase5_gate_pass": false,
+    "reason": "Gate 5 requires C11 SCA73 IPC latency on Windows/Linux and SCA76 scale-out; SCA74 Python crash tests and SCA76 fixture pass, while C11 port/IPC and Linux target remain OPEN/BLOCKED"
+  },
+  "open_or_blocked_items": [
+    "c11_inner_fma_port_SCA73",
+    "ipc_latency_lt_10us",
+    "linux_x86_64_target"
+  ],
+  "qjournal_crash_suite": {
+    "all_pass": true,
+    "crash_kill_recovery": {
+      "child_exit_code": 17,
+      "child_expected_exit": 17,
+      "pass": true,
+      "recovery": {
+        "dropped_lines": 1,
+        "verify": {
+          "head": "5a33a9c471353db4dccde4e0856b8ada570c16015af1abdc357e309dcdd3124e",
+          "ok": true,
+          "records": 3
+        }
+      },
+      "verify_before_recovery": {
+        "error": "invalid JSON at line 3",
+        "ok": false,
+        "records": 3
+      }
+    },
+    "tamper_detection_and_rollback": {
+      "pass": true,
+      "verify_after_rollback": {
+        "head": "f349104a8fc67154f9c7188de108ad7682d3399c9634585aafc5a5af98dd146f",
+        "ok": true,
+        "records": 4
+      },
+      "verify_tampered": {
+        "error": "hash mismatch at 1",
+        "ok": false,
+        "records": 4
+      }
+    },
+    "torn_tail_recovery": {
+      "append_after_recovery_seq": 5,
+      "dropped_lines": 1,
+      "pass": true,
+      "verify_after_recovery": {
+        "head": "c0c2d392a4b9ced31167db3dd04b3e56194bbda5369fd77a646ea106026aa7d8",
+        "ok": true,
+        "records": 5
+      }
+    }
+  },
+  "stress_128_1e5": {
+    "K": 50,
+    "L_K_epoch": 0.9523220797036269,
+    "L_K_near_target": true,
+    "L_K_target": 0.95,
+    "b0": 20,
+    "coefficient": "1023/1024",
+    "epochs": 2000,
+    "final_absmax": 9.5367431640625e-06,
+    "hard_bit_cap": 4096,
+    "n_states": 128,
+    "peak_below_4096": true,
+    "peak_bit_width": 521,
+    "projection": "Pi_2b0",
+    "scope_note": "diagonal exact rational contraction fixture for bit-growth ceiling only; does not replace 3-state law shadowing audit",
+    "spectral_radius": 0.9990234375,
+    "ticks": 100000,
+    "ticks_per_second": 51249.10730510463
+  },
+  "stress_ok": true
+}

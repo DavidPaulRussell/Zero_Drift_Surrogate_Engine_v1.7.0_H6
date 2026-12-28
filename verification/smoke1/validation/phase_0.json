@@ -1,0 +1,115 @@
+{
+  "controls_expected": [
+    "control_gaussian_iid",
+    "control_shuffled_time",
+    "control_nonautonomous_rank1_drift",
+    "control_quadratic_closure_obstruction"
+  ],
+  "datasets": {
+    "control_gaussian_iid": {
+      "content_sha256": "9b7563ff0afbf12e5ce756c48a04dcb9d72c1cdaf37a15d9f82d8aee40d756d3",
+      "shape": [
+        1001,
+        16
+      ]
+    },
+    "control_nonautonomous_rank1_drift": {
+      "content_sha256": "ab0fbd71c41d3dbce740fe99ddbab46f8dd1b944f6e0235ac96936707dd60925",
+      "shape": [
+        1001,
+        16
+      ]
+    },
+    "control_quadratic_closure_obstruction": {
+      "content_sha256": "efd02ba1aa304e7c317ee53aebdef6990403b07cb3362f850f4d71bfaf4db003",
+      "shape": [
+        1001,
+        16
+      ]
+    },
+    "control_shuffled_time": {
+      "content_sha256": "a230f69c02fb03570ee3fa5a0c9ccc9dc758ddc34c9f317bf67cd2146688fdef",
+      "shape": [
+        1001,
+        16
+      ]
+    },
+    "positive": {
+      "content_sha256": "0f28122e587cca6f67281ed8e6d8f9c705eca86f66b2a5addb4e93317ee710b3",
+      "shape": [
+        1001,
+        16
+      ]
+    }
+  },
+  "gate0_pass": true,
+  "manifest_verify": {
+    "bad": [],
+    "checked": 5,
+    "ok": true
+  },
+  "normalization": {
+    "mean_z": [
+      -0.29077383165655957,
+      -0.019658198181497475,
+      -0.4737036671705909,
+      0.08393874779589329,
+      -0.5000676774967229,
+      0.011819476933345256,
+      0.024162059608350314,
+      0.7409696385215117,
+      -0.24716067751777743,
+      0.48919921554203577,
+      0.06251111513664484,
+      0.06314889899110755,
+      0.39733287486149,
+      -0.18586050067435014,
+      -0.010928696136806295,
+      0.012368204987640642
+    ],
+    "scale_z": [
+      0.02884437728528192,
+      0.05505648902555783,
+      0.03638115364768714,
+      0.04990430647884887,
+      0.04009823742828341,
+      0.12331330822084746,
+      0.02756035331978861,
+      0.13119951443244127,
+      0.10472891622370534,
+      0.08918629871866,
+      0.002644356609050856,
+      0.038364995460177714,
+      0.12016078091190625,
+      0.009931584678149584,
+      0.10778186400588385,
+      0.1103143095674724
+    ],
+    "u_scale": 1.0,
+    "y_mean": [
+      -0.29077383165655957,
+      -0.019658198181497475,
+      -0.4737036671705909
+    ],
+    "y_scale": [
+      0.02884437728528192,
+      0.05505648902555783,
+      0.03638115364768714
+    ]
+  },
+  "split_slices": {
+    "crystallization": [
+      0,
+      600
+    ],
+    "regime_shift_stress": [
+      850,
+      1000
+    ],
+    "shift_tick_global": 880,
+    "validation_shadowing": [
+      600,
+      850
+    ]
+  }
+}

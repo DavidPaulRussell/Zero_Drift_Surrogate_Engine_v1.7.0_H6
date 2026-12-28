@@ -1,0 +1,23 @@
+{
+  "build_id": "UMF8S-B01",
+  "config_sha256": "845e10d0b29a133a2d1ecb0d441605ca17956b1b9cea8702ab56b314c930dba0",
+  "digest_sha256": "12342c8b886a2806e8ed0e6344d133550ff67349f76d1d00319c7c5b4c160509",
+  "elapsed_seconds": 30.12779299999238,
+  "execution_id": "B01-refimpl-python-1.0.0",
+  "gates": {
+    "phase0": true,
+    "phase1": true,
+    "phase2": true,
+    "phase3": false,
+    "phase4": false,
+    "qg1": "PARTIAL",
+    "qg2": true,
+    "qg3": false,
+    "qg4": true
+  },
+  "law_sha256": "de87597d3f10669ccb00fc1d1718daf841bf051523373fdd32d3f6ccfa1bd915",
+  "platform": "win32",
+  "pnrg1_sha256": "c4879f73ea7601ae6f3c8a1a8de0c75da585619ddbd8c65914df1970be3eb2e5",
+  "python": "3.15.2",
+  "wnt1_sha256": "b515464fa389918a40b2ac9595115b9c89fbc7c38687fe302f5690a4c1c3f77f"
+}

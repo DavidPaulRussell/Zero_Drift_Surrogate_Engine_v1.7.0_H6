@@ -1,0 +1,534 @@
+{
+  "components": {
+    "abi_selftest": {
+      "PRP1_size": 80,
+      "RCP1_size": 96,
+      "WNT1_size": 96,
+      "ed25519_rfc8032_test1_ok": true
+    },
+    "anomaly_monitor": {
+      "delta_max": 0.02,
+      "journal": {
+        "head": "f127defcc6071b2c85dbed0a860bf29ecf734aaa40dd12fee0be5c8cf016de2c",
+        "ok": true,
+        "records": 1
+      },
+      "melt": {
+        "action": "halt Tier A state mutation; freeze law; trigger Plane 2 re-chart",
+        "distance_inf": 0.4174365553623298,
+        "epoch": 1,
+        "global_tick": 610,
+        "status": "ANOMALY_MELT",
+        "threshold": 0.02
+      },
+      "monitor_ok": false,
+      "pre_shift_false_alarms": 1,
+      "shift_tick": 880,
+      "ticks_from_shift_to_melt": -270,
+      "trace": [
+        {
+          "distance_inf": 0.4174365553623298,
+          "epoch": 1,
+          "exceeded": true,
+          "global_tick": 610,
+          "threshold": 0.02
+        }
+      ],
+      "within_2_epochs": true
+    },
+    "crystallization": {
+      "d_r": 3,
+      "krylov_iters": [
+        {
+          "k": 0,
+          "rel_residual": 0.145836881,
+          "rho_k": 0.0,
+          "rows_P": 3,
+          "terminated": true
+        }
+      ],
+      "law_sha256": "5e6088b16b888b6379a499c837260cdf19e94ce0e4603a996e9b97f8edebe627",
+      "ovpp": {
+        "accepted_steps": 6,
+        "defect_trace": [
+          0.237502129,
+          0.222876322,
+          0.206045837,
+          0.187524463,
+          0.169022949,
+          0.165224004,
+          0.15303522
+        ],
+        "final_defect": 0.15303522,
+        "initial_defect": 0.237502129,
+        "strict_descent": true,
+        "weights": {
+          "closure_leak": 0.25,
+          "residual": 0.6,
+          "term_ratio": 0.15
+        }
+      },
+      "pnrg1": {
+        "bytes": 108,
+        "compiler29": {
+          "dead_rows": [],
+          "rows_removed": 0
+        },
+        "n_instr": 7,
+        "n_terms": 6,
+        "sha256": "53ad0cce41ac453499392d742f63ce470ca651fcd9fd31ce372fa32c73393fde",
+        "typing": {
+          "classes": [
+            "Q",
+            "Ref(iota_input)",
+            "Ref(sigma_0)",
+            "Ref(sigma_1)",
+            "Ref(sigma_2)"
+          ],
+          "dynamic_fallbacks": 0,
+          "errors": [],
+          "instructions_typed": 6,
+          "ok": true,
+          "type_classes": 5
+        },
+        "u_format_problems": [],
+        "u_format_valid": true
+      },
+      "quantization_max_abs_error": 1.8942690722445477e-05,
+      "readout_r2": 0.9995748307845982,
+      "spectral_radius_A0": 0.667236328125
+    },
+    "epoch_selection": {
+      "K_safe": 10,
+      "candidates": [
+        {
+          "K": 10,
+          "below_ceiling": true,
+          "below_hard_cap": true,
+          "ceiling": 2048,
+          "peak_bit_width": 146,
+          "ticks_exercised": 250
+        },
+        {
+          "K": 25,
+          "below_ceiling": true,
+          "below_hard_cap": true,
+          "ceiling": 2048,
+          "peak_bit_width": 326,
+          "ticks_exercised": 250
+        },
+        {
+          "K": 50,
+          "below_ceiling": true,
+          "below_hard_cap": true,
+          "ceiling": 2048,
+          "peak_bit_width": 625,
+          "ticks_exercised": 250
+        },
+        {
+          "K": 100,
+          "below_ceiling": true,
+          "below_hard_cap": true,
+          "ceiling": 2048,
+          "peak_bit_width": 1224,
+          "ticks_exercised": 200
+        }
+      ],
+      "chosen_K": 10,
+      "selection_rule": "largest K in candidates with peak_bit_width < 2048"
+    },
+    "manifest_content_hashes": {
+      "control_gaussian_iid": "9b7563ff0afbf12e5ce756c48a04dcb9d72c1cdaf37a15d9f82d8aee40d756d3",
+      "control_nonautonomous_rank1_drift": "ab0fbd71c41d3dbce740fe99ddbab46f8dd1b944f6e0235ac96936707dd60925",
+      "control_quadratic_closure_obstruction": "efd02ba1aa304e7c317ee53aebdef6990403b07cb3362f850f4d71bfaf4db003",
+      "control_shuffled_time": "a230f69c02fb03570ee3fa5a0c9ccc9dc758ddc34c9f317bf67cd2146688fdef",
+      "positive": "0f28122e587cca6f67281ed8e6d8f9c705eca86f66b2a5addb4e93317ee710b3"
+    },
+    "ovpp_summary": {
+      "accepted_steps": 6,
+      "defect_trace": [
+        0.237502129,
+        0.222876322,
+        0.206045837,
+        0.187524463,
+        0.169022949,
+        0.165224004,
+        0.15303522
+      ],
+      "strict_descent": true
+    },
+    "phase1_classification": {
+      "controls": {
+        "control_gaussian_iid": {
+          "admitted": false,
+          "d_r": 16,
+          "diagnostics": {
+            "D": 16,
+            "N": 1000,
+            "bilinear_norm": 0.0,
+            "closure_leak": 1.016818557,
+            "d_r": 16,
+            "energy_top_dr": 1.0,
+            "eps_star": 0.0001,
+            "eta_stability": 0.01,
+            "holdout_rel_residual": 1.016918557,
+            "is_projection_original_space": false,
+            "is_row_stochastic_original_space": false,
+            "r2_holdout": -0.034123352,
+            "r2_train": 0.027981852,
+            "singular_values_top8": [
+              34.736085,
+              34.571031,
+              34.461527,
+              33.554949,
+              33.322069,
+              32.701029,
+              32.057705,
+              31.598735
+            ],
+            "spectral_radius_A0": 0.112359513
+          },
+          "eta_ind": 1.034123,
+          "label": "T14",
+          "reason": "r2_train 0.0280 < 0.98; r2_holdout -0.0341 < 0.98; holdout_rel_residual 1.0169 > 0.05",
+          "residual_witness": null,
+          "retraction_allowed": false,
+          "subtype": "closure_obstruction",
+          "typed_error": "E_closure"
+        },
+        "control_nonautonomous_rank1_drift": {
+          "admitted": true,
+          "d_r": 1,
+          "diagnostics": {
+            "D": 16,
+            "N": 1000,
+            "bilinear_norm": 0.0,
+            "closure_leak": 0.049199102,
+            "d_r": 1,
+            "energy_top_dr": 0.999950664,
+            "eps_star": 0.0001,
+            "eta_stability": 0.01,
+            "holdout_rel_residual": 0.049299102,
+            "is_projection_original_space": false,
+            "is_row_stochastic_original_space": false,
+            "r2_holdout": 0.997569599,
+            "r2_train": 0.997388464,
+            "singular_values_top8": [
+              22.303987,
+              0.127342,
+              0.059352,
+              0.041321,
+              0.029906,
+              0.024921,
+              0.022019,
+              0.015459
+            ],
+            "spectral_radius_A0": 0.99881956
+          },
+          "eta_ind": 0.00243,
+          "label": "T1",
+          "reason": "linear-in-state dynamics closed within eps*",
+          "residual_witness": null,
+          "retraction_allowed": true,
+          "subtype": "linear",
+          "typed_error": ""
+        },
+        "control_quadratic_closure_obstruction": {
+          "admitted": false,
+          "d_r": 1,
+          "diagnostics": {
+            "D": 16,
+            "N": 1000,
+            "bilinear_norm": 0.0,
+            "closure_leak": 1.09803004,
+            "d_r": 1,
+            "energy_top_dr": 0.998261856,
+            "eps_star": 0.0001,
+            "eta_stability": 0.01,
+            "holdout_rel_residual": 1.09813004,
+            "is_projection_original_space": false,
+            "is_row_stochastic_original_space": false,
+            "r2_holdout": -0.205889584,
+            "r2_train": 0.985463895,
+            "singular_values_top8": [
+              0.293084,
+              0.003543,
+              0.003435,
+              0.003382,
+              0.003338,
+              0.003299,
+              0.003274,
+              0.003188
+            ],
+            "spectral_radius_A0": 0.430946373
+          },
+          "eta_ind": 1.20589,
+          "label": "T14",
+          "reason": "r2_holdout -0.2059 < 0.98; holdout_rel_residual 1.0981 > 0.05",
+          "residual_witness": null,
+          "retraction_allowed": false,
+          "subtype": "closure_obstruction",
+          "typed_error": "E_closure"
+        },
+        "control_shuffled_time": {
+          "admitted": false,
+          "d_r": 3,
+          "diagnostics": {
+            "D": 16,
+            "N": 1000,
+            "bilinear_norm": 0.0,
+            "closure_leak": 1.015033636,
+            "d_r": 3,
+            "energy_top_dr": 0.997592686,
+            "eps_star": 0.0001,
+            "eta_stability": 0.01,
+            "holdout_rel_residual": 1.015133636,
+            "is_projection_original_space": false,
+            "is_row_stochastic_original_space": false,
+            "r2_holdout": -0.030496299,
+            "r2_train": 0.007956655,
+            "singular_values_top8": [
+              160.328671,
+              123.099811,
+              16.564388,
+              8.862119,
+              3.509269,
+              1.4028,
+              1.277768,
+              1.226684
+            ],
+            "spectral_radius_A0": 0.039753464
+          },
+          "eta_ind": 1.030496,
+          "label": "T14",
+          "reason": "r2_train 0.0080 < 0.98; r2_holdout -0.0305 < 0.98; holdout_rel_residual 1.0151 > 0.05",
+          "residual_witness": null,
+          "retraction_allowed": false,
+          "subtype": "closure_obstruction",
+          "typed_error": "E_closure"
+        }
+      },
+      "fixtures": {
+        "fixture_T10_markov": {
+          "admitted": true,
+          "d_r": 4,
+          "eta_ind": 0.0,
+          "expectation_met": false,
+          "label": "T4",
+          "retraction_allowed": true,
+          "typed_error": ""
+        },
+        "fixture_T11_bad_kkt": {
+          "admitted": true,
+          "d_r": 2,
+          "eta_ind": 0.0,
+          "expectation_met": true,
+          "label": "T4",
+          "retraction_allowed": true,
+          "typed_error": ""
+        },
+        "fixture_T11_optimisation": {
+          "admitted": true,
+          "d_r": 2,
+          "eta_ind": 0.0,
+          "expectation_met": false,
+          "label": "T4",
+          "retraction_allowed": true,
+          "typed_error": ""
+        },
+        "fixture_T14_quadratic": {
+          "admitted": false,
+          "d_r": 1,
+          "eta_ind": 6.091137288958785e+23,
+          "expectation_met": true,
+          "label": "T14",
+          "retraction_allowed": false,
+          "typed_error": "E_closure"
+        },
+        "fixture_T4_projection": {
+          "admitted": false,
+          "d_r": 2,
+          "eta_ind": 1.023999,
+          "expectation_met": false,
+          "label": "T14",
+          "retraction_allowed": false,
+          "typed_error": "E_closure"
+        }
+      },
+      "positive": {
+        "admitted": false,
+        "d_r": 3,
+        "diagnostics": {
+          "D": 16,
+          "N": 600,
+          "bilinear_norm": 0.32147351,
+          "closure_leak": 0.153909088,
+          "d_r": 3,
+          "energy_top_dr": 0.997487646,
+          "eps_star": 0.0001,
+          "eta_stability": 0.01,
+          "holdout_rel_residual": 0.154009088,
+          "is_projection_original_space": false,
+          "is_row_stochastic_original_space": false,
+          "r2_holdout": 0.976281201,
+          "r2_train": 0.979813173,
+          "singular_values_top8": [
+            95.376357,
+            19.330491,
+            10.274434,
+            3.436804,
+            2.693288,
+            1.115074,
+            0.984007,
+            0.947377
+          ],
+          "spectral_radius_A0": 0.494221121
+        },
+        "eta_ind": 0.023719,
+        "label": "T14",
+        "reason": "r2_train 0.9798 < 0.98; r2_holdout 0.9763 < 0.98; holdout_rel_residual 0.1540 > 0.05",
+        "residual_witness": null,
+        "retraction_allowed": false,
+        "subtype": "closure_obstruction",
+        "typed_error": "E_closure"
+      }
+    },
+    "qg2": {
+      "all_rejected_with_E_closure": false,
+      "controls": {
+        "gaussian_iid": {
+          "admitted": false,
+          "d_r": 16,
+          "eta_ind": 1.034123,
+          "label": "T14",
+          "r2_holdout": -0.034123352,
+          "r2_train": 0.027981852,
+          "typed_error": "E_closure"
+        },
+        "nonautonomous_rank1_drift": {
+          "admitted": true,
+          "d_r": 1,
+          "eta_ind": 0.00243,
+          "label": "T1",
+          "r2_holdout": 0.997569599,
+          "r2_train": 0.997388464,
+          "typed_error": ""
+        },
+        "quadratic_closure_obstruction": {
+          "admitted": false,
+          "d_r": 1,
+          "eta_ind": 1.20589,
+          "label": "T14",
+          "r2_holdout": -0.205889584,
+          "r2_train": 0.985463895,
+          "typed_error": "E_closure"
+        },
+        "shuffled_time": {
+          "admitted": false,
+          "d_r": 3,
+          "eta_ind": 1.030496,
+          "label": "T14",
+          "r2_holdout": -0.030496299,
+          "r2_train": 0.007956655,
+          "typed_error": "E_closure"
+        }
+      },
+      "false_promotions": [
+        "nonautonomous_rank1_drift"
+      ],
+      "n_controls": 4,
+      "pass": false,
+      "t14_fixture_rejected": true
+    },
+    "qg4": {
+      "pass": true,
+      "penrose": {
+        "all_pass": true,
+        "conditions": {
+          "MP_axiom1_P_PT_P_eq_P": true,
+          "MP_axiom2_PT_P_PT_eq_PT": true,
+          "MP_axiom3_P_PT_symmetric": true,
+          "MP_axiom4_PT_P_symmetric": true,
+          "P_is_idempotent_P2_eq_P": true,
+          "P_is_symmetric_PT_eq_P": true,
+          "residual_I_minus_P_symmetric_idempotent": true,
+          "trace_equals_rank_2": true
+        },
+        "matrix_P": [
+          [
+            "16/21",
+            "0",
+            "8/21",
+            "-4/21"
+          ],
+          [
+            "0",
+            "16/21",
+            "4/21",
+            "8/21"
+          ],
+          [
+            "8/21",
+            "4/21",
+            "5/21",
+            "0"
+          ],
+          [
+            "-4/21",
+            "8/21",
+            "0",
+            "5/21"
+          ]
+        ],
+        "method": "exact Fraction Gauss-Jordan over rational B (4x2); no floating point",
+        "rank": 2
+      },
+      "woodbury": {
+        "all_pass": true,
+        "inverse_of_2x2_S_exact": true,
+        "method": "exact Fraction arithmetic; (A+UV)^-1 == A^-1 - A^-1 U (I+V A^-1 U)^-1 V A^-1",
+        "residual_product_is_identity": true,
+        "woodbury_identity_exact": true
+      }
+    },
+    "shadowing": {
+      "K": 10,
+      "K_meanings": {
+        "K": 10,
+        "n_ticks": 250
+      },
+      "L_K": 0.018748074685048074,
+      "L_K_below_1": true,
+      "delta_inf_bound": 4.76837158203125e-07,
+      "measured_max_divergence": 4.706780398489041e-07,
+      "n_epochs": 25,
+      "peak_bit_width_exact": 3021,
+      "peak_bit_width_projected": 146,
+      "prop_5_1_ceiling": 4.859477427777528e-07,
+      "strictly_below_ceiling": true
+    },
+    "stress_128": {
+      "K": 50,
+      "L_K_epoch": 0.9523220797036269,
+      "L_K_near_target": true,
+      "L_K_target": 0.95,
+      "b0": 20,
+      "coefficient": "1023/1024",
+      "epochs": 2000,
+      "final_absmax": 9.5367431640625e-06,
+      "hard_bit_cap": 4096,
+      "n_states": 128,
+      "peak_below_4096": true,
+      "peak_bit_width": 521,
+      "projection": "Pi_2b0",
+      "scope_note": "diagonal exact rational contraction fixture for bit-growth ceiling only; does not replace 3-state law shadowing audit",
+      "spectral_radius": 0.9990234375,
+      "ticks": 100000,
+      "ticks_per_second": 42849.783101081885
+    },
+    "wnt1_hex": "574e543101000c000000e80300000000000003000100030000005e6088b16b888b6379a499c837260cdf19e94ce0e4603a996e9b97f8edebe627457a5db98ec44b5d3b647906549abaabba94136da686fca59a04765d14e01d82000000000000"
+  },
+  "digest_sha256": "c4cfcfbee65ba35d860b38899d3f87b5f1e70ab5ca5db5efe8d5123133d74849",
+  "edition": "B01-refimpl-python-1.0.0",
+  "schema": "b01.artifacts.digest.v1"
+}

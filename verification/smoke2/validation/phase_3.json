@@ -1,0 +1,178 @@
+{
+  "anomaly_monitor": {
+    "delta_max": 0.02,
+    "journal": {
+      "head": "e597efa16830fa1788395f0aeaa8dcbcff1339f22f2b1a73a6b352ddd4d5905b",
+      "ok": true,
+      "records": 5
+    },
+    "melt": {
+      "action": "halt Tier A state mutation; freeze law; trigger Plane 2 re-chart",
+      "distance_inf": 0.028204106117004413,
+      "epoch": 5,
+      "global_tick": 725,
+      "status": "ANOMALY_MELT",
+      "threshold": 0.02
+    },
+    "monitor_ok": false,
+    "pre_shift_false_alarms": 1,
+    "shift_tick": 880,
+    "ticks_from_shift_to_melt": -155,
+    "trace": [
+      {
+        "distance_inf": 0.0022855821815765953,
+        "epoch": 1,
+        "exceeded": false,
+        "global_tick": 625,
+        "threshold": 0.02
+      },
+      {
+        "distance_inf": 0.009566610987686686,
+        "epoch": 2,
+        "exceeded": false,
+        "global_tick": 650,
+        "threshold": 0.02
+      },
+      {
+        "distance_inf": 0.009242931949877797,
+        "epoch": 3,
+        "exceeded": false,
+        "global_tick": 675,
+        "threshold": 0.02
+      },
+      {
+        "distance_inf": 0.010725544135401277,
+        "epoch": 4,
+        "exceeded": false,
+        "global_tick": 700,
+        "threshold": 0.02
+      },
+      {
+        "distance_inf": 0.028204106117004413,
+        "epoch": 5,
+        "exceeded": true,
+        "global_tick": 725,
+        "threshold": 0.02
+      }
+    ],
+    "within_2_epochs": true
+  },
+  "epoch_selection": {
+    "K_safe": 25,
+    "candidates": [
+      {
+        "K": 10,
+        "below_ceiling": true,
+        "below_hard_cap": true,
+        "ceiling": 1000,
+        "peak_bit_width": 368,
+        "ticks_exercised": 250
+      },
+      {
+        "K": 25,
+        "below_ceiling": true,
+        "below_hard_cap": true,
+        "ceiling": 1000,
+        "peak_bit_width": 876,
+        "ticks_exercised": 250
+      },
+      {
+        "K": 50,
+        "below_ceiling": false,
+        "below_hard_cap": true,
+        "ceiling": 1000,
+        "peak_bit_width": 1722,
+        "ticks_exercised": 250
+      },
+      {
+        "K": 100,
+        "below_ceiling": false,
+        "below_hard_cap": true,
+        "ceiling": 1000,
+        "peak_bit_width": 3418,
+        "ticks_exercised": 200
+      }
+    ],
+    "chosen_K": 25,
+    "selection_rule": "largest K in candidates with peak_bit_width < 1000"
+  },
+  "gate3_pass": false,
+  "rollout_1000_ticks": {
+    "K": 25,
+    "all_sig_verified": false,
+    "anomaly_melt": null,
+    "anomaly_trace": [],
+    "chain_head": "511e6f000039ce30baa38849f11245a57899ea3c1661fa2a4dc1b3fbb81d422a",
+    "journal": {
+      "head": "9f08341cc76b189c0dd86bc6c19ea5219a75cfaa4928a59c8e243b1a4505a10c",
+      "ok": true,
+      "records": 40
+    },
+    "n_epochs_completed": 40,
+    "n_receipts": 40,
+    "peak_bit_width": 877,
+    "projection": "Pi_2b0",
+    "receipt_rcp1_bytes_unique": [
+      96
+    ],
+    "signature_verified_all": false
+  },
+  "shadowing_audit": {
+    "K": 25,
+    "K_meanings": {
+      "K": 25,
+      "n_ticks": 250
+    },
+    "L_K": 0.03689364383730074,
+    "L_K_below_1": true,
+    "delta_inf_bound": 4.76837158203125e-07,
+    "measured_max_divergence": 4.601905225776193e-07,
+    "n_epochs": 10,
+    "peak_bit_width_exact": 8507,
+    "peak_bit_width_projected": 876,
+    "per_epoch": [
+      {
+        "divergence_inf": 3.083161543848689e-07,
+        "epoch": 1
+      },
+      {
+        "divergence_inf": 1.1155112539240619e-07,
+        "epoch": 2
+      },
+      {
+        "divergence_inf": 4.564827128517024e-07,
+        "epoch": 3
+      },
+      {
+        "divergence_inf": 4.601905225776193e-07,
+        "epoch": 4
+      },
+      {
+        "divergence_inf": 2.946968484796031e-07,
+        "epoch": 5
+      },
+      {
+        "divergence_inf": 4.4565610854419013e-07,
+        "epoch": 6
+      },
+      {
+        "divergence_inf": 2.941170512693603e-07,
+        "epoch": 7
+      },
+      {
+        "divergence_inf": 3.31892051175231e-07,
+        "epoch": 8
+      },
+      {
+        "divergence_inf": 2.7408554914565286e-07,
+        "epoch": 9
+      },
+      {
+        "divergence_inf": 3.626552493862789e-07,
+        "epoch": 10
+      }
+    ],
+    "prop_5_1_ceiling": 4.951033238976693e-07,
+    "strictly_below_ceiling": true
+  }
+}

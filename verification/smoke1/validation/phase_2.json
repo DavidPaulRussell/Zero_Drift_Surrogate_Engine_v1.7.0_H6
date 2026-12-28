@@ -1,0 +1,262 @@
+{
+  "crystallization": {
+    "d_r": 3,
+    "dropped_zero_terms": [],
+    "eta_stability": 0.01,
+    "krylov_iters": [
+      {
+        "k": 0,
+        "rel_residual": 0.145836881,
+        "rho_k": 0.0,
+        "rows_P": 3,
+        "terminated": true
+      }
+    ],
+    "ovpp": {
+      "accepted_steps": 6,
+      "defect_trace": [
+        0.237502129,
+        0.222876322,
+        0.206045837,
+        0.187524463,
+        0.169022949,
+        0.165224004,
+        0.15303522
+      ],
+      "final_defect": 0.15303522,
+      "initial_defect": 0.237502129,
+      "iterations": [
+        {
+          "action": "full_fit",
+          "alpha": 0,
+          "closure_leak": 0.0,
+          "defect": 0.237502129,
+          "n_terms": 8,
+          "rel_residual": 0.145836881,
+          "term_ratio": 1.0
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 1,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.222876322,
+          "n_terms": 7,
+          "rel_residual": 0.152710537,
+          "removed_column": 3,
+          "removed_factors": [
+            "x0",
+            "u"
+          ],
+          "removed_max_abs_coef": 0.089080339,
+          "term_ratio": 0.875
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 2,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.206045837,
+          "n_terms": 6,
+          "rel_residual": 0.155909729,
+          "removed_column": 7,
+          "removed_factors": [],
+          "removed_max_abs_coef": 0.126313075,
+          "term_ratio": 0.75
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 3,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.187524463,
+          "n_terms": 5,
+          "rel_residual": 0.156290771,
+          "removed_column": 5,
+          "removed_factors": [
+            "x2",
+            "u"
+          ],
+          "removed_max_abs_coef": 0.189741029,
+          "term_ratio": 0.625
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 4,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.169022949,
+          "n_terms": 4,
+          "rel_residual": 0.156704915,
+          "removed_column": 4,
+          "removed_factors": [
+            "x1",
+            "u"
+          ],
+          "removed_max_abs_coef": 0.136523333,
+          "term_ratio": 0.5
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 5,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.165224004,
+          "n_terms": 3,
+          "rel_residual": 0.18162334,
+          "removed_column": 1,
+          "removed_factors": [
+            "x1"
+          ],
+          "removed_max_abs_coef": 0.444347124,
+          "term_ratio": 0.375
+        },
+        {
+          "accepted": true,
+          "action": "remove_min_coef",
+          "alpha": 6,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.15303522,
+          "n_terms": 2,
+          "rel_residual": 0.192558699,
+          "removed_column": 2,
+          "removed_factors": [
+            "x2"
+          ],
+          "removed_max_abs_coef": 0.610362061,
+          "term_ratio": 0.25
+        },
+        {
+          "accepted": false,
+          "action": "remove_min_coef",
+          "alpha": 7,
+          "below_gamma": false,
+          "closure_leak": 0.0,
+          "defect": 0.159391237,
+          "n_terms": 1,
+          "rel_residual": 0.234402062,
+          "removed_column": 0,
+          "removed_factors": [
+            "x0"
+          ],
+          "removed_max_abs_coef": 0.667225253,
+          "term_ratio": 0.125
+        }
+      ],
+      "strict_descent": true,
+      "weights": {
+        "closure_leak": 0.25,
+        "residual": 0.6,
+        "term_ratio": 0.15
+      }
+    },
+    "pnrg1": {
+      "bytes": 108,
+      "compiler29": {
+        "dead_rows": [],
+        "rows_removed": 0
+      },
+      "n_instr": 7,
+      "n_terms": 6,
+      "sha256": "53ad0cce41ac453499392d742f63ce470ca651fcd9fd31ce372fa32c73393fde",
+      "typing": {
+        "classes": [
+          "Q",
+          "Ref(iota_input)",
+          "Ref(sigma_0)",
+          "Ref(sigma_1)",
+          "Ref(sigma_2)"
+        ],
+        "dynamic_fallbacks": 0,
+        "errors": [],
+        "instructions_typed": 6,
+        "ok": true,
+        "type_classes": 5
+      },
+      "u_format_problems": [],
+      "u_format_valid": true
+    },
+    "quantization": {
+      "max_abs_error": 1.8942690722445477e-05,
+      "max_b": 24,
+      "rel_tol": 2e-05,
+      "terms": [
+        {
+          "abs_error": 1.1074823512036147e-05,
+          "b": 12,
+          "factors": [
+            "x0"
+          ],
+          "float": 0.667225253301488,
+          "out": 0,
+          "p": 2733
+        },
+        {
+          "abs_error": 5.43537562602836e-06,
+          "b": 14,
+          "factors": [
+            "u"
+          ],
+          "float": -2.707941341968124,
+          "out": 0,
+          "p": -44367
+        },
+        {
+          "abs_error": 6.023248080522237e-06,
+          "b": 15,
+          "factors": [
+            "x0"
+          ],
+          "float": 0.16652840058004448,
+          "out": 1,
+          "p": 5457
+        },
+        {
+          "abs_error": 5.606339353425582e-06,
+          "b": 14,
+          "factors": [
+            "u"
+          ],
+          "float": 1.3537043368081034,
+          "out": 1,
+          "p": 22179
+        },
+        {
+          "abs_error": 7.653279106817346e-06,
+          "b": 14,
+          "factors": [
+            "x0"
+          ],
+          "float": -0.19646451468964318,
+          "out": 2,
+          "p": -3219
+        },
+        {
+          "abs_error": 1.8942690722445477e-05,
+          "b": 14,
+          "factors": [
+            "u"
+          ],
+          "float": -1.5647393580905276,
+          "out": 2,
+          "p": -25637
+        }
+      ]
+    },
+    "readout_r2": 0.9995748307845982,
+    "ridge_lambda": 1e-10,
+    "signal_energy_captured": 0.9974876457502165,
+    "spectral_ok": true,
+    "spectral_radius_A0": 0.667236328125,
+    "stlsq_gamma": 0.002
+  },
+  "gate2_pass": true,
+  "law_sha256": "5e6088b16b888b6379a499c837260cdf19e94ce0e4603a996e9b97f8edebe627",
+  "readout_r2": 0.9995748307845982
+}

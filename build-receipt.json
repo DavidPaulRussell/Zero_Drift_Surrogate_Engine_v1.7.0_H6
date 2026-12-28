@@ -1,0 +1,96 @@
+{
+  "build_id": "UMF8S-B01",
+  "source_spec": "MPW-UMF-8S-001",
+  "execution_id": "B01-refimpl-python-1.0.0",
+  "status": "reference implementation executed on synthetic fixture; PRODUCTION HOLD remains",
+  "gates": {
+    "phase0": "PASS",
+    "phase1": "PASS",
+    "phase2": "PASS",
+    "phase3": "PASS",
+    "phase4": "PARTIAL",
+    "phase5": "OPEN/BLOCKED",
+    "gate4_pass": false,
+    "gate5_pass": false
+  },
+  "quality_gates": {
+    "QG1": "PARTIAL (Windows 3x bit-exact; Linux NOT_EXECUTED; bit 0)",
+    "QG2": "PASS",
+    "QG3": "PASS",
+    "QG4": "PASS"
+  },
+  "robustness_gates": {
+    "RG0": "PASS",
+    "RG1": "PASS (external locators PRIMARY_SOURCE_UNVERIFIED)",
+    "RG2": "PASS",
+    "RG3": "PASS",
+    "RG4": "PASS",
+    "RG5": "PASS",
+    "RG6": "PARTIAL",
+    "RG7": "PARTIAL",
+    "RG8": "PASS"
+  },
+  "digest_sha256": "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7",
+  "law_sha256": "de87597d3f10669ccb00fc1d1718daf841bf051523373fdd32d3f6ccfa1bd915",
+  "pnrg1_sha256": "c4879f73ea7601ae6f3c8a1a8de0c75da585619ddbd8c65914df1970be3eb2e5",
+  "wnt1": {
+    "sha256": "f01a087ad10cb0ec44f7e9d501b76f0704d0b583f4432fefd30614e612403f3d",
+    "qg_bits_int": 14,
+    "qg_bits_map": {
+      "QG1": false,
+      "QG2": true,
+      "QG3": true,
+      "QG4": true
+    },
+    "signature_verified": true,
+    "size_bytes": 96
+  },
+  "tests": {
+    "pytest": "16 passed",
+    "log": "logs/pytest.log"
+  },
+  "preflight": {
+    "overall": "PASS",
+    "checks_ok": 17,
+    "checks_total": 18
+  },
+  "source_vaults_modified": false,
+  "artifact_hashes": {
+    "config.json": "c4f1e1e487b1c025b10b64f3c510c78dd13e42e222c63816d7eb17d52f708cf0",
+    "results.md": "59aed6d5e9b0ce95c1d57012e94941f22add7114be4d2612f4ea1e35011b76dd",
+    "decisions.md": "5a54e6651dca13f85a743909137ce2b435b0ecff7640b37d282bbfa2da6876c2",
+    "spec-scope.md": "376d3299aa012dcf3b5d52c386b13344fd40b5717adfdac08b3ba8e647334091",
+    "mechanism-design.md": "7fbd42057d08d5c4ba12eb3a31788ec094c23edb0df4c4b722aea5f2431920b7",
+    "task-evidence.md": "e438af49d9a7493ac5c65d1bc425916f889895dce7d81f82c6d87c2fdb444ed9",
+    "failure-cards.md": "65d3600b7b8ce469908a3d75cbc842ba1b7179abb7a0289b8d0c152c8774d595",
+    "hardening.md": "00b4bfe77021150c3eee8ad444d540b137fa43fddbbabcf75c4adaceb7741039",
+    "threat-model.md": "d91bc590c65c0cd340b61133ee31f310c94e03086f9b9e71d42d8155d25304ef",
+    "rollback-register.md": "0af1ad146d6d302ccabfbb1ca28b57b28a679e91cf83844b5085d5773fdcc95e",
+    "limitations.md": "867db1f14820078e61c07e896a8a762aa481ba03bae4e1d721a4cf9b23de0257",
+    "ff_triage.md": "06ff7aefae2b7f4c4ec64b418f4556ad28c0a1066f9960b4724916762110a786",
+    "artifacts/law_umf.json": "fa234b9b57cb304ec54faa6d425b2d0b27a978bcec47479283dbe328b03a2bc2",
+    "artifacts/law.pnrg1": "c4879f73ea7601ae6f3c8a1a8de0c75da585619ddbd8c65914df1970be3eb2e5",
+    "artifacts/WNT1.bin": "f01a087ad10cb0ec44f7e9d501b76f0704d0b583f4432fefd30614e612403f3d",
+    "artifacts/WNT1.sig": "db098428910b6200678ab51dee809656a85f3e2aa56b27b085beca569804fe0d",
+    "artifacts_digest.json": "282aa5d20610e4c4307484217fc932b5742763b80d53188b8cd1df2904911a8d",
+    "component-run.json": "948c6a8a3293c052bc7d12ff971b7d3bd6e78b32d32f7383eb6af51ea5eed503",
+    "preflight/report.json": "ef10393bc29a88423a9fad3d8d6631313e7f6892ab80f56143807f4375896069",
+    "validation/phase_0.json": "5ee413a8ef786e5d9c83147611616d230d7aef2240259e1384f07ac9d2bacdc0",
+    "validation/phase_1.json": "0ded6fea266aeed1260e28bcbd2d5bdd48eaf947824f6963435c24a20138c1d7",
+    "validation/phase_2.json": "82c06c4f65602a3d4785594e7b1cd5166e9edaeede01d4456cca788523a3d569",
+    "validation/phase_3.json": "cec70b74b4aa56d72da69e87a5cdefa16b626112341c6cbff012e1a677dc4fd2",
+    "validation/phase_4.json": "e1d8ff308d715cc401990aa1d12314fbd35fec7ba2fdbce388cb4a7a214776f4",
+    "validation/phase_5.json": "213ee4b87064c3a940810af5cd3c156fba4dd22ed1e381a0d6c9173caed21e26",
+    "validation/qg1_replay.json": "730d952eee161a2d1560ad34e040870819ce4bb24f5d2131bca48472768bd088",
+    "abi/umf_abi.h": "aed52427231e645257202bc024e598174a3cbe188aee04605e8092f5403fb415",
+    "abi/abi.py": "ba9d0549df691c470478fe7320f8e24e62e28214734464ee0651cae0bc35cb03"
+  },
+  "open_items": [
+    "QG1 Linux target",
+    "C11 compile + IPC latency + C QExactPersist",
+    "manual card adjudication",
+    "PNRG1/ABI spec reconciliation",
+    "remaining T-classes",
+    "independent verifier"
+  ]
+}

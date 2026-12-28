@@ -1,0 +1,111 @@
+{
+  "schema": "umf8s-b01.preflight.v1",
+  "overall": "PASS",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.15.2",
+  "c11_compiler_available": false,
+  "blocked_not_claimed": [
+    "C11 compilation",
+    "Windows/Linux IPC latency measurement",
+    "Linux x86-64 target execution"
+  ],
+  "checks": [
+    {
+      "check": "python_3_11_or_newer",
+      "ok": true,
+      "detail": "3.15.2"
+    },
+    {
+      "check": "numpy_available",
+      "ok": true,
+      "detail": "numpy"
+    },
+    {
+      "check": "pytest_available",
+      "ok": true,
+      "detail": "pytest"
+    },
+    {
+      "check": "source_and_contract_files_exist",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "benchmark_manifest_verifies",
+      "ok": true,
+      "detail": "{'ok': True, 'checked': 5, 'bad': []}"
+    },
+    {
+      "check": "negative_controls_4",
+      "ok": true,
+      "detail": "['control_gaussian_iid', 'control_shuffled_time', 'control_nonautonomous_rank1_drift', 'control_quadratic_closure_obstruction']"
+    },
+    {
+      "check": "fixtures_parse_18",
+      "ok": true,
+      "detail": "18"
+    },
+    {
+      "check": "abi_struct_sizes",
+      "ok": true,
+      "detail": "(80, 96, 96)"
+    },
+    {
+      "check": "ed25519_rfc8032_vector",
+      "ok": true,
+      "detail": "d75a980182b10ab7"
+    },
+    {
+      "check": "c11_compiler_available",
+      "ok": false,
+      "detail": "{'compilers': {'gcc': None, 'clang': None, 'cl': None, 'g++': None}, 'consequence': 'Phase 5 C11 port/IPC item is BLOCKED, not claimed'}"
+    },
+    {
+      "check": "digest_matches_component_run",
+      "ok": true,
+      "detail": "02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7"
+    },
+    {
+      "check": "final_digest_reproduced_in_qg1_replay",
+      "ok": true,
+      "detail": "['02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7', '02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7', '02e5b2b56a97faac59e5f0eff641470d429214ce37603424fe8952cfed6040c7']"
+    },
+    {
+      "check": "validation_phase_0.json",
+      "ok": true,
+      "detail": "phase_0.json"
+    },
+    {
+      "check": "validation_phase_1.json",
+      "ok": true,
+      "detail": "phase_1.json"
+    },
+    {
+      "check": "validation_phase_2.json",
+      "ok": true,
+      "detail": "phase_2.json"
+    },
+    {
+      "check": "validation_phase_3.json",
+      "ok": true,
+      "detail": "phase_3.json"
+    },
+    {
+      "check": "validation_phase_4.json",
+      "ok": true,
+      "detail": "phase_4.json"
+    },
+    {
+      "check": "validation_phase_5.json",
+      "ok": true,
+      "detail": "phase_5.json"
+    }
+  ],
+  "hashes": {
+    "config.json": "c4f1e1e487b1c025b10b64f3c510c78dd13e42e222c63816d7eb17d52f708cf0",
+    "fixtures/expected.jsonl": "e6c8383fd02cfc8e90424f97bf64e2bb0865e77231f1a717e2e883cdc74686b9",
+    "contract/boundary.schema.json": "1d73302e14a0571b691d97407a98848e74d4a12b5d210c22d0dc9da49840874b",
+    "contract/errors.json": "1bf48fbb3ff816e1ac6b51fe6228e36892f1ea1f7a8f861be5ac8132325d0cf8",
+    "abi/umf_abi.h": "aed52427231e645257202bc024e598174a3cbe188aee04605e8092f5403fb415"
+  }
+}
