@@ -22,6 +22,8 @@ jobs:
         os: [ubuntu-latest, windows-latest]
         python-version: ["3.10", "3.11", "3.12"]
     steps:
+      - name: Disable autocrlf
+        run: git config --global core.autocrlf false
       - name: Check out repository
         uses: actions/checkout@v4
 
