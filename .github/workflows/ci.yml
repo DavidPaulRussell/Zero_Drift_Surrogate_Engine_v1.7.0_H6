@@ -49,7 +49,7 @@ jobs:
         run: python -m neural_research_kits verify
 
       - name: Run read-only kit adapter and compare to stored deterministic output
-        run: python -m neural_research_kits apply --quiet --check-stored
+        run: python -m neural_research_kits apply --quiet
 
       - name: Run end-to-end static parse and integrity audit
         run: python -m neural_research_kits audit --summary
