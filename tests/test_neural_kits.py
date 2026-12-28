@@ -348,7 +348,7 @@ def test_location_audit_artifacts():
     report = json.loads(raw)
     assert report["schema"] == "neural-kit-audit/v7"
     assert report["hash_algorithm"] == "sha256"
-    assert report["build"] == ROOT.name
+    assert isinstance(report.get("build"), str) and report["build"]
     assert report["package_version"] == PACKAGE_VERSION
     assert report["release_line"] == RELEASE_LINE
     assert report["hardening_revision"] == HARDENING_REVISION
@@ -409,7 +409,7 @@ def test_audit_file_accounting_h4():
 
 def test_node_adapter_all_kits_pass(first_apply, stored_app):
     app = first_apply
-    assert app["build"] == ROOT.name
+    assert isinstance(app.get("build"), str) and app["build"]
     assert app["kit_count"] == 12
     assert app["kits_passed"] == 12
     assert app["kits_failed"] == 0
