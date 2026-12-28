@@ -51,7 +51,7 @@
 | `py` | 28 | 331,635 | 6,501 | 0 | 70 | 0 | 527 | 0 | 2 |
 | `sig` | 7 | 448 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `txt` | 7 | 76,934 | 1,088 | 0 | 0 | 0 | 143 | 0 | 0 |
-| `yml` | 1 | 1,800 | 61 | 0 | 0 | 0 | 88 | 0 | 0 |
+| `yml` | 1 | 1,785 | 61 | 0 | 0 | 0 | 88 | 0 | 0 |
 
 ## Line-by-line file audit
 
@@ -61,7 +61,7 @@ parser/syntax result, flags, full SHA-256 digest and manifest accounting coverag
 
 | File | Kind | Bytes | Lines | Endings | Enc | Tabs | Trail ws | Max len | Status | Covered by | SHA-256 | Flags |
 |---|---|---:|---:|---|---|---:|---:|---:|---|---|---|---|
-| `.github/workflows/ci.yml` | yml | 1,800 | 61 | lf | utf-8 | 0 | 0 | 88 | ok | integration | 0de5cf349d61c990ff91249793a2fcb3011a0e661f5875caa5e121abdc478f32 |  |
+| `.github/workflows/ci.yml` | yml | 1,785 | 61 | lf | utf-8 | 0 | 0 | 88 | ok | integration | 39589d124419a936c114559ab5ffb95f8449019fadd8f01b82b3441d37230443 |  |
 | `.gitignore` | gitignore | 207 | 14 | lf | utf-8 | 0 | 0 | 63 | ok | integration | 03b4c04ccd4ac1a40a06b1046c677fe391df1b4d2207539d9475b474b9837b0c |  |
 | `CHANGELOG.md` | md | 9,445 | 187 | lf | utf-8 | 0 | 0 | 111 | ok | integration | 8e200b46e5401ffc8596bcec08064979f915263f178d536637946e0b4b2a66a4 |  |
 | `COPYRIGHT` | txt | 1,332 | 23 | lf | utf-8 | 0 | 0 | 85 | ok | integration | 7c25878a0aa21b8f344d03be5977e2e84b1313d8cc586f135bb13268a5eb74c5 |  |

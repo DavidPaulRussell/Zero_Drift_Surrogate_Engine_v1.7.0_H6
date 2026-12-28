@@ -359,8 +359,8 @@
     {
       "path": ".github/workflows/ci.yml",
       "kind": "yml",
-      "bytes": 1800,
-      "sha256": "0de5cf349d61c990ff91249793a2fcb3011a0e661f5875caa5e121abdc478f32",
+      "bytes": 1785,
+      "sha256": "39589d124419a936c114559ab5ffb95f8449019fadd8f01b82b3441d37230443",
       "encoding": "utf-8",
       "lines": 61,
       "line_endings": "lf",
