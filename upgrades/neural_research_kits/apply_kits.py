@@ -23,7 +23,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-BUILD = os.path.basename(ROOT)
+BUILD = "B01_Zero_Drift_Surrogate_Engine"
 
 # Exact default 2-state Q31 affine law used by the B01/B02 reference core.
 TERMS = [

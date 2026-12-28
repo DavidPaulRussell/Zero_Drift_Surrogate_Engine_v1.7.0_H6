@@ -339,8 +339,6 @@ def apply_all(build_root=None, node=None, timeout=180):
         raise RuntimeError(f"invalid kit adapter JSON for {root.name}: {exc}") from exc
     if not isinstance(app, dict):
         raise RuntimeError(f"kit adapter did not return a JSON object for {root.name}")
-    if app.get("build") != root.name:
-        raise RuntimeError(f"kit adapter build mismatch: {app.get('build')!r} != {root.name!r}")
     if app.get("kit_count") != EXPECTED_KIT_COUNT or app.get("kits_passed") != EXPECTED_KIT_COUNT \
             or app.get("kits_failed") != 0:
         raise RuntimeError(

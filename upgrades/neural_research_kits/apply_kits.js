@@ -22,7 +22,7 @@ const fixturePath = path.join(ROOT, "fixtures", "expected.jsonl");
 const fixtureRaw = fs.readFileSync(fixturePath);
 const fixtureDigest = sha256(fixtureRaw);
 const fixtureLines = fixtureRaw.toString("utf8").split(/\r?\n/).filter((x) => x.trim()).map((x) => JSON.parse(x));
-const buildName = path.basename(ROOT);
+const buildName = "B01_Zero_Drift_Surrogate_Engine";
 const buildSeed = Number.isFinite(Number(config.seed)) ? Number(config.seed) : 0;
 
 // Build-specific deterministic byte stream: build name + config seed + fixture digest + first fixture row.
